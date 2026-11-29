@@ -155,7 +155,7 @@ kanban-plugin: board
 	[MCON Controller](https://www.getohsnap.co.uk/products/mcon-magnetic-controller?variant=52801906704711) 149.99GBP
 - [ ] [Cutting mat](https://amzn.eu/d/08GoNRn0) 3.95GBP
 - [ ] [7 inch IPS screen](https://amzn.eu/d/04PUbpN8) 40.79GBP
-- [ ] [WEIKAV NUT87 White Kit](https://www.aliexpress.com/item/1005013090248410.html?) 125.38GBP
+- [ ] [WEIKAV NUT87 Blue Colour](https://www.aliexpress.com/item/1005013090248410.html?) 125.38GBP
 	[SteelSeries Fortnite Fishstick PBT Keycaps](https://amzn.eu/d/0j47L2XS) 61.25GBP
 	[Arctic Fox Switches 90pcs](https://www.aliexpress.com/item/1005010149555052.html?) 18.30GBP
 	TOTAL 204.93GBP
