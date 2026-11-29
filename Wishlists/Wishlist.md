@@ -19,7 +19,6 @@ kanban-plugin: board
 	> - [FINAL FANTASY VII REMAKE INTERGRADE](https://www.loaded.com/final-fantasy-vii-remake-intergrade-pc-steam-eu) 9.79GBP
 	> - [007 First Light](https://www.loaded.com/007-first-light-pc-steam) 28.99GBP
 	> - [Far Cry 3](https://store.steampowered.com/app/220240/Far_Cry_3/) 16.99GBP
-	> - [Grand Theft Auto IV: The Complete Edition](https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition/) 16.99GBP
 	> - [Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/) 49.99GBP (wait for sale)
 
 
