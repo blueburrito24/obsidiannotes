@@ -10,6 +10,7 @@ kanban-plugin: board
 - [ ] [the gym group, one stop, off-peak hours](https://www.thegymgroup.com/find-a-gym/birmingham-gyms/birmingham-perry-barr/) 26.99GBP/month
 	^ 101.96GBP per term
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
+- [ ] ["In 2099... This Shirt is Blue!!!" Tee](https://httpswwwteepubliccomstoresgodzillamendoza.dashery.com/products/46407526-in-2099-this-shirt-is-blue-t-shirt) 25USD
 - [ ] [GPD Pocket 4; Ryzen AI 9 HX370, 32GB, 2TB](https://amzn.eu/d/020zIIVu) 1,435.99GBP
 - [ ] [Gulikit TT Max](https://amzn.eu/d/02dEtSNI) 69.99GBP per controller
 - [ ] [8BitDo Ultimate 2C Bluetooth](https://amzn.eu/d/01gNGEv8) 24.98GBP per controller; cheap, can buy multiple
