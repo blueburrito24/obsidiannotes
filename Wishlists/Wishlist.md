@@ -20,6 +20,16 @@ kanban-plugin: board
 	> - [007 First Light](https://www.loaded.com/007-first-light-pc-steam) 28.99GBP
 	> - [Far Cry 3](https://store.steampowered.com/app/220240/Far_Cry_3/) 16.99GBP
 	> - [Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/) 49.99GBP (wait for sale)
+- [ ] >[!Books]-
+	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
+	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
+	> - [Ibn Taymiyyah on Divine Simplicity](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-divine-simplicity) 10GBP
+	> - [Ibn Aqil al-Hanbali's Essay on Islamic Manners](https://www.daral-arqam.co.uk/products/essay-on-islamic-manners) 6GBP
+	> - [Prophetic Pearls](https://www.daral-arqam.co.uk/products/prophetic-pearls-pb) 15GBP
+	> - [The 40 Hadith of Imam Nawawi](https://darussalam.com/the-40-hadith-of-imam-nawawi/) 18.99GBP
+	> - [The Arabic and English Text of Al-Nawawi's Forty Hadith](https://salafibookstore.com/product/the-arabic-and-english-text-of-al-nawawis-forty-hadith/) 4.50GBP
+	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
+	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
 
 
 ## Recipes
