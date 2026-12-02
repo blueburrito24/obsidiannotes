@@ -200,8 +200,7 @@ kanban-plugin: board
 
 ## Term #3<br>TOTAL ---GBP
 
-- [ ] During this term I will save 2,000GBP.
-- [ ] ## This leaves me with 1,100/3,100GBP.
+- [ ] During this term I want to save 2,000GBP of my 3,100GBP.
 - [ ] I will then need to split 1,100GBP across the three months of Term #3; about 366GBP per month to spend on gym, transit and other expenses.
 
 
