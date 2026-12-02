@@ -38,8 +38,6 @@ kanban-plugin: board
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
 	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
 	> - [AC FACTORY (Revoltech) Bleeding Edge Armour Iron Man](https://www.aliexpress.com/item/1005013428974108.html?) 34.92GBP
-	> - [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
-	> - [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
 	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
 	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips, also I think sanding down these details would be good
 	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
@@ -190,7 +188,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,117.61GBP
+## Term #2<br>TOTAL 1,302.99GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -204,8 +202,10 @@ kanban-plugin: board
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
 - [ ] [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP x2 (164GBP)
-- [ ] ## This leaves me with 1,882.39/3,000GBP.
-- [ ] I will then need to split 1,894.91GBP across the three months of Term #2; about 627GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
+- [ ] [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
+- [ ] ## This leaves me with 1,697.01/3,000GBP.
+- [ ] I will then need to split 1,697.01GBP across the three months of Term #2; about 565GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
