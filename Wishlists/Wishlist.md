@@ -35,10 +35,6 @@ kanban-plugin: board
 	> - [Sentinel MARVEL Fighting Armor Wolverine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2Ja3r63yrZWjrYrApArxxo) 56.70GBP
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
 	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
-	> - [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP
-	> - [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
-	> - [SEXYICE UNKVAL Ambusher](https://hsunnytoy.com/en-gb/products/unkval-assault-type-2-ambusher?variant=51670710026535) 118GBP
-	> - [SEXYICE UNKVAL Smasher](https://hsunnytoy.com/en-gb/products/anaconda-strike-ver) 125GBP
 	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
@@ -180,7 +176,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 991.62GBP
+## Term #2<br>TOTAL 1,265.62GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD MagSafe-compatible Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=68&spec=52&from=ip_page) 46.99GBP
@@ -194,14 +190,16 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
-- [ ] ## This leaves me with 2,008.38/3,000GBP.
-- [ ] I will then need to split 2,008.38GBP across the three months of Term #2; about 669GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
+- [ ] [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP x2 (164GBP)
+- [ ] ## This leaves me with 1,734.38/3,000GBP.
+- [ ] I will then need to split 1,734.38GBP across the three months of Term #2; about 578GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
 
 - [ ] During this term I want to save 2,000GBP of my 3,100GBP.
-- [ ] I will then need to split 1,100GBP across the three months of Term #3; about 366GBP per month to spend on gym, transit and other expenses.
+- [ ] There isn't much to do in the third term so I would just put the 2,000GBP away in my savings, spend as I need to from the leftover 1,100GBP during the term and afterwards put away whatever is left.
 
 
 ***
