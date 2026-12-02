@@ -37,12 +37,12 @@ kanban-plugin: board
 	> - [Sentinel MARVEL Fighting Armor Wolverine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2Ja3r63yrZWjrYrApArxxo) 56.70GBP
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
 	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
-	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
 	> - [AC FACTORY (Revoltech) Bleeding Edge Armour Iron Man](https://www.aliexpress.com/item/1005013428974108.html?) 34.92GBP
-	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
-	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips, also I think sanding down these details would be good
 	> - [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
 	> - [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
+	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
+	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips, also I think sanding down these details would be good
+	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
 	> - [macro photography LED light with diffuser](https://www.aliexpress.com/item/1005009684942771.html?) 37.41GBP
