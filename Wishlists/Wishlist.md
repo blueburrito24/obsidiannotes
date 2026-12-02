@@ -36,6 +36,10 @@ kanban-plugin: board
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
 	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
 	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
+	> - [MAX FACTORY Nishimura Style Drawing Doll](https://www.nin-nin-game.com/en/good-smile-company/224106-nishimura-style-figure-drawing-doll-gray-color-ver-max-factory-good-smile-company-.html) 112.69GBP
+	> - [AC FACTORY (Revoltech) Bleeding Edge Armour Iron Man](https://www.aliexpress.com/item/1005013428974108.html?) 34.92GBP
+	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
+	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
 	> - [macro photography LED light with diffuser](https://www.aliexpress.com/item/1005009684942771.html?) 37.41GBP
@@ -43,6 +47,8 @@ kanban-plugin: board
 	> - [novelinks 6pcs 4"x6" photo storage boxes](https://amzn.eu/d/00wY1Jy1) 8.99GBP
 	> - [PuriPla Skateboard Model Set](https://www.nin-nin-game.com/en/miniatures/143281-puripla-figure-sports-figure-skateboard-plastic-model-dig-.html) 13.51GBP
 	> - Hasegawa 1/12 Motorcycle Model Sets, typically 20GBP~
+	> - [fahrulstore35 S8 (backpack & skateboard)](https://fahrulstore35.bigcartel.com/product/s8) 14USD
+	> - [fahrulstore35 S5 (backpack)](https://fahrulstore35.bigcartel.com/product/s5) 9USD
 	> - [SHF style display stands](https://www.aliexpress.com/item/1005007197618662.html?) 10.09GBP for 10pcs
 	> - [Revoltech Expansion Pack Vol 1](https://www.aliexpress.com/item/1005010608693434.html?) 25.29GBP
 	> - [1/12 scale blast effects 4pcs](https://www.aliexpress.com/item/1005012785426038.html?) 9.29GBP per set + 5.21GBP shipping
