@@ -20,6 +20,8 @@ kanban-plugin: board
 	> - [007 First Light](https://www.loaded.com/007-first-light-pc-steam) 28.99GBP
 	> - [Far Cry 3](https://store.steampowered.com/app/220240/Far_Cry_3/) 16.99GBP
 	> - [Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/) 49.99GBP (wait for sale)
+	> - [Resident Evil 2](https://www.loaded.com/resident-evil-2-biohazard-re-pc-steam-emea) 4.99GBP
+	> - [Dead Space](https://www.eneba.com/gb/steam-dead-space-steam-steam-key-global) 9GBP~
 - [ ] >[!Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
@@ -39,6 +41,8 @@ kanban-plugin: board
 	> - [AC FACTORY (Revoltech) Bleeding Edge Armour Iron Man](https://www.aliexpress.com/item/1005013428974108.html?) 34.92GBP
 	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
 	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips, also I think sanding down these details would be good
+	> - [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
+	> - [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
 	> - [macro photography LED light with diffuser](https://www.aliexpress.com/item/1005009684942771.html?) 37.41GBP
