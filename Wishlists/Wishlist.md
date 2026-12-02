@@ -12,6 +12,7 @@ kanban-plugin: board
 - [ ] ["In 2099... This Shirt is Blue!!!" Tee](https://httpswwwteepubliccomstoresgodzillamendoza.dashery.com/products/46407526-in-2099-this-shirt-is-blue-t-shirt) 25USD
 - [ ] [Gulikit TT Max](https://amzn.eu/d/02dEtSNI) 69.99GBP per controller
 - [ ] [8BitDo Ultimate 2C Bluetooth](https://amzn.eu/d/01gNGEv8) 24.98GBP per controller; cheap, can buy multiple
+- [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
 - [ ] >[!Games]-
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
 	> - [CONTROL Ultimate Edition](https://www.loaded.com/control-ultimate-edition-pc-steam) 5.99GBP
