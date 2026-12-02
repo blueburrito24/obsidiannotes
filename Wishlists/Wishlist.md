@@ -30,6 +30,28 @@ kanban-plugin: board
 	> - [The Arabic and English Text of Al-Nawawi's Forty Hadith](https://salafibookstore.com/product/the-arabic-and-english-text-of-al-nawawis-forty-hadith/) 4.50GBP
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
+- [ ] >[!Figures]-
+	> - [Sentinel MARVEL Fighting Armor Iron Spider (Miles Morales)](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JGNR2ZGTkRFLP4ZchQcBb) 50.87GBP
+	> - [Sentinel MARVEL Fighting Armor Wolverine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2Ja3r63yrZWjrYrApArxxo) 56.70GBP
+	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
+	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
+	> - [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP
+	> - [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
+	> - [SEXYICE UNKVAL Ambusher](https://hsunnytoy.com/en-gb/products/unkval-assault-type-2-ambusher?variant=51670710026535) 118GBP
+	> - [SEXYICE UNKVAL Smasher](https://hsunnytoy.com/en-gb/products/anaconda-strike-ver) 125GBP
+	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
+- [ ] >[!Figure accessories]-
+	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
+	> - [macro photography LED light with diffuser](https://www.aliexpress.com/item/1005009684942771.html?) 37.41GBP
+	> - [Ulanzi MT-08 Clip kit](https://www.aliexpress.com/item/4000262959653.html) 20.77GBP
+	> - [novelinks 6pcs 4"x6" photo storage boxes](https://amzn.eu/d/00wY1Jy1) 8.99GBP
+	> - [PuriPla Skateboard Model Set](https://www.nin-nin-game.com/en/miniatures/143281-puripla-figure-sports-figure-skateboard-plastic-model-dig-.html) 13.51GBP
+	> - Hasegawa 1/12 Motorcycle Model Sets, typically 20GBP~
+	> - [SHF style display stands](https://www.aliexpress.com/item/1005007197618662.html?) 10.09GBP for 10pcs
+	> - [Revoltech Expansion Pack Vol 1](https://www.aliexpress.com/item/1005010608693434.html?) 25.29GBP
+	> - [1/12 scale blast effects 4pcs](https://www.aliexpress.com/item/1005012785426038.html?) 9.29GBP per set + 5.21GBP shipping
+	> - [1/12 scale long beam effect](https://www.aliexpress.com/item/1005013213784367.html?) 4.99GBP per piece
+	> - [MEZCO ONE:12 COLLECTIVE Wolverine effect pieces](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m62393453699) 37.11GBP
 
 
 ## Recipes
