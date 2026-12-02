@@ -10,7 +10,6 @@ kanban-plugin: board
 	^ 101.96GBP per term
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
 - [ ] ["In 2099... This Shirt is Blue!!!" Tee](https://httpswwwteepubliccomstoresgodzillamendoza.dashery.com/products/46407526-in-2099-this-shirt-is-blue-t-shirt) 25USD
-- [ ] [GPD Pocket 4; Ryzen AI 9 HX370, 32GB, 2TB](https://amzn.eu/d/020zIIVu) 1,435.99GBP
 - [ ] [Gulikit TT Max](https://amzn.eu/d/02dEtSNI) 69.99GBP per controller
 - [ ] [8BitDo Ultimate 2C Bluetooth](https://amzn.eu/d/01gNGEv8) 24.98GBP per controller; cheap, can buy multiple
 - [ ] >[!Games]-
@@ -36,10 +35,9 @@ kanban-plugin: board
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
 	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
 	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
-	> - [MAX FACTORY Nishimura Style Drawing Doll](https://www.nin-nin-game.com/en/good-smile-company/224106-nishimura-style-figure-drawing-doll-gray-color-ver-max-factory-good-smile-company-.html) 112.69GBP
 	> - [AC FACTORY (Revoltech) Bleeding Edge Armour Iron Man](https://www.aliexpress.com/item/1005013428974108.html?) 34.92GBP
 	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
-	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips
+	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips, also I think sanding down these details would be good
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
 	> - [macro photography LED light with diffuser](https://www.aliexpress.com/item/1005009684942771.html?) 37.41GBP
@@ -53,6 +51,11 @@ kanban-plugin: board
 	> - [Revoltech Expansion Pack Vol 1](https://www.aliexpress.com/item/1005010608693434.html?) 25.29GBP
 	> - [1/12 scale blast effects 4pcs](https://www.aliexpress.com/item/1005012785426038.html?) 9.29GBP per set + 5.21GBP shipping
 	> - [1/12 scale long beam effect](https://www.aliexpress.com/item/1005013213784367.html?) 4.99GBP per piece
+	> - [sh_figuposes Optic Blast effect](https://www.ebay.co.uk/itm/860191417538?) 15.99GBP
+	> - [sh_figuposes Death Beam effect](https://www.ebay.co.uk/itm/860188063943?) 4.99GBP
+	> - [sh_figuposes Blast Charge effect](https://www.ebay.co.uk/itm/860188098505?) 2.99GBP
+	> - [sh_figuposes Black Flash effect](https://www.ebay.co.uk/itm/860155009179?) 5.99GBP
+	> - [sh_figuposes Impact Effect](https://www.ebay.co.uk/itm/860195181015?) 3.99GBP
 	> - [MEZCO ONE:12 COLLECTIVE Wolverine effect pieces](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m62393453699) 37.11GBP
 
 
