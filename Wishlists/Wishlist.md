@@ -13,6 +13,7 @@ kanban-plugin: board
 - [ ] [Gulikit TT Max](https://amzn.eu/d/02dEtSNI) 69.99GBP per controller
 - [ ] [8BitDo Ultimate 2C Bluetooth](https://amzn.eu/d/01gNGEv8) 24.98GBP per controller; cheap, can buy multiple
 - [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
+- [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
 - [ ] >[!Games]-
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
 	> - [CONTROL Ultimate Edition](https://www.loaded.com/control-ultimate-edition-pc-steam) 5.99GBP
@@ -37,6 +38,7 @@ kanban-plugin: board
 	> - [Sentinel MARVEL Fighting Armor Wolverine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2Ja3r63yrZWjrYrApArxxo) 56.70GBP
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
 	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
+	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man & Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m25576966999) 78.92GBP
 	> - [AC FACTORY (Revoltech) Bleeding Edge Armour Iron Man](https://www.aliexpress.com/item/1005013428974108.html?) 34.92GBP
 	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
 	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips, also I think sanding down these details would be good
