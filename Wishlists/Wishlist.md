@@ -23,6 +23,7 @@ kanban-plugin: board
 	> - [Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/) 49.99GBP (wait for sale)
 	> - [Resident Evil 2](https://www.loaded.com/resident-evil-2-biohazard-re-pc-steam-emea) 4.99GBP
 	> - [Dead Space](https://www.eneba.com/gb/steam-dead-space-steam-steam-key-global) 9GBP~
+	> - [Devil May Cry HD collection](https://www.loaded.com/devil-may-cry-hd-collection-pc-steam-eu) 5.79GBP
 - [ ] >[!Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
@@ -42,6 +43,7 @@ kanban-plugin: board
 	> - [AC FACTORY (Revoltech) Bleeding Edge Armour Iron Man](https://www.aliexpress.com/item/1005013428974108.html?) 34.92GBP
 	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
 	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips, also I think sanding down these details would be good
+	> - [Revoltech Amazing Yamaguchi Batman Hellbat](https://www.comicsandcocktails.co.uk/store/**PRE-ORDER**-Kaiyodo-Amazing-Yamaguchi-Revoltech-Batman-Hellbat-Action-Figure-p828714103) 102.99GBP
 	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
