@@ -25,6 +25,10 @@ kanban-plugin: board
 	> - [Resident Evil 2](https://www.loaded.com/resident-evil-2-biohazard-re-pc-steam-emea) 4.99GBP
 	> - [Dead Space](https://www.eneba.com/gb/steam-dead-space-steam-steam-key-global) 9GBP~
 	> - [Devil May Cry HD collection](https://www.loaded.com/devil-may-cry-hd-collection-pc-steam-eu) 5.79GBP
+	> - [STEINS;GATE](https://www.g2a.com/steinsgate-pc-steam-gift-europe-i10000027670007) 13.57GBP
+	> - [CLANNAD](https://store.steampowered.com/app/324160/CLANNAD/) 37.99GBP
+	> - [Sakura no Uta](https://store.steampowered.com/app/4818880/Sakura_no_Uta_To_Dance_Over_the_Cherry_Blossoms/) (Releases Dec 17)
+	> - [planeterian HD](https://store.steampowered.com/app/623080/planetarian_HD/) 6.99GBP
 - [ ] >[!Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
