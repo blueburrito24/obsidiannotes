@@ -36,12 +36,13 @@ kanban-plugin: board
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
 - [ ] >[!Figures]-
 	> - [Sentinel MARVEL Fighting Armor Iron Spider (Miles Morales)](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JGNR2ZGTkRFLP4ZchQcBb) 50.87GBP
-	> - [Sentinel MARVEL Fighting Armor Wolverine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2Ja3r63yrZWjrYrApArxxo) 56.70GBP
+	> - [Sentinel MARVEL Fighting Armor Wolverine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m36948773161) 44.89GBP
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
-	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
-	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man & Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m25576966999) 78.92GBP
+	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man](https://zenmarket.jp/product.aspx?shop=rakuten&itemCode=otakarasouko%3A10414176) 59.32GBP
+	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m97711778301) 38.91GBP
 	> - [Revoltech Amazing Yamaguchi Batman Hellbat](https://www.comicsandcocktails.co.uk/store/**PRE-ORDER**-Kaiyodo-Amazing-Yamaguchi-Revoltech-Batman-Hellbat-Action-Figure-p828714103) 102.99GBP
-	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
+	> - [Revoltech Tokusatsu Iron Man bundle; Mark 1, Mark 2, Mark 3, Mark 5, War Machine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m72718799457) 104.56GBP
+	> - [Gene Interference Series QK-ST-002 Model](https://www.aliexpress.com/item/1005011940998366.html?) 36.49GBP
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
 	> - [macro photography LED light with diffuser](https://www.aliexpress.com/item/1005009684942771.html?) 37.41GBP
