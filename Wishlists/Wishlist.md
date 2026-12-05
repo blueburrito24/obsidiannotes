@@ -38,6 +38,7 @@ kanban-plugin: board
 	> - [Sentinel MARVEL Fighting Armor Iron Spider (Miles Morales)](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JGNR2ZGTkRFLP4ZchQcBb) 50.87GBP
 	> - [Sentinel MARVEL Fighting Armor Wolverine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m36948773161) 44.89GBP
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
+	> - [Sentinel RE:EDIT War Machine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=dYCmx63GiE9s6nnLcUevTB) 27.39GBP
 	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man](https://zenmarket.jp/product.aspx?shop=rakuten&itemCode=otakarasouko%3A10414176) 59.32GBP
 	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m97711778301) 38.91GBP
 	> - [Revoltech Amazing Yamaguchi Batman Hellbat](https://www.comicsandcocktails.co.uk/store/**PRE-ORDER**-Kaiyodo-Amazing-Yamaguchi-Revoltech-Batman-Hellbat-Action-Figure-p828714103) 102.99GBP
@@ -190,7 +191,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,302.99GBP
+## Term #2<br>TOTAL 1,424.99GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -202,12 +203,13 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
+- [ ] [Retroid Pocket 4 Pro](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-4-handheld) 122GBP~
 - [ ] [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
 - [ ] [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP x2 (164GBP)
 - [ ] [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
 - [ ] [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
-- [ ] ## This leaves me with 1,697.01/3,000GBP.
-- [ ] I will then need to split 1,697.01GBP across the three months of Term #2; about 565GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,575.01/3,000GBP.
+- [ ] I will then need to split 1,697.01GBP across the three months of Term #2; about 525GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
@@ -235,6 +237,6 @@ kanban-plugin: board
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,true,true,false,false,false,false],"lane-width":345}
+{"kanban-plugin":"board","list-collapse":[false,true,true,false,false,false,false],"lane-width":500}
 ```
 %%
