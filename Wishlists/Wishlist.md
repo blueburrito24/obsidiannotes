@@ -14,6 +14,7 @@ kanban-plugin: board
 - [ ] [8BitDo Ultimate 2C Bluetooth](https://amzn.eu/d/01gNGEv8) 24.98GBP per controller; cheap, can buy multiple
 - [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
+- [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] >[!Games]-
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
 	> - [CONTROL Ultimate Edition](https://www.loaded.com/control-ultimate-edition-pc-steam) 5.99GBP
@@ -41,7 +42,6 @@ kanban-plugin: board
 	> - [Sentinel RE:EDIT War Machine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=dYCmx63GiE9s6nnLcUevTB) 27.39GBP
 	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man](https://zenmarket.jp/product.aspx?shop=rakuten&itemCode=otakarasouko%3A10414176) 59.32GBP
 	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m97711778301) 38.91GBP
-	> - [Revoltech Amazing Yamaguchi Batman Hellbat](https://www.comicsandcocktails.co.uk/store/**PRE-ORDER**-Kaiyodo-Amazing-Yamaguchi-Revoltech-Batman-Hellbat-Action-Figure-p828714103) 102.99GBP
 	> - [Revoltech Tokusatsu Iron Man bundle; Mark 1, Mark 2, Mark 3, Mark 5, War Machine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m72718799457) 104.56GBP
 	> - [Gene Interference Series QK-ST-002 Model](https://www.aliexpress.com/item/1005011940998366.html?) 36.49GBP
 - [ ] >[!Figure accessories]-
