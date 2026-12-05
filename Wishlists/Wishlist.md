@@ -40,9 +40,6 @@ kanban-plugin: board
 	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
 	> - [Sentinel MARVEL Fighting Armor Captain Marvel](https://www.nin-nin-game.com/en/action-figures/252410-marvel-captain-marvel-fighting-armor-sentinel-.html) 82.29GBP
 	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man & Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m25576966999) 78.92GBP
-	> - [AC FACTORY (Revoltech) Bleeding Edge Armour Iron Man](https://www.aliexpress.com/item/1005013428974108.html?) 34.92GBP
-	> - [AC FACTORY (Revoltech) Symbiote Spider-Man](https://www.aliexpress.com/item/1005011673531523.html?) 29.39GBP
-	^ I would like to remove the eyes and insignia using isopropyl alcohol and q-tips, also I think sanding down these details would be good
 	> - [Revoltech Amazing Yamaguchi Batman Hellbat](https://www.comicsandcocktails.co.uk/store/**PRE-ORDER**-Kaiyodo-Amazing-Yamaguchi-Revoltech-Batman-Hellbat-Action-Figure-p828714103) 102.99GBP
 	> - [Gene Interference Series QK-ST-002 Model](https://www.nin-nin-game.com/en/action-figures/213983-gene-interference-series-qk-st-002-112-plastic-model-quankai-studio-.html) 46.25GBP
 - [ ] >[!Figure accessories]-
