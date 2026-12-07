@@ -195,25 +195,26 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,424.99GBP
+## Term #2<br>TOTAL 1,412.78GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 - [ ] [7 inch IPS screen](https://amzn.eu/d/04PUbpN8) 40.79GBP
-- [ ] [WEIKAV NUT87 White Colour](https://www.aliexpress.com/item/1005013090248410.html?) 138.19GBP
+- [ ] [Keychron V3 Max](https://amzn.eu/d/00qt43Zw) 109.99GBP
 	[SteelSeries Fortnite Guff Edition PBT Keycaps](https://amzn.eu/d/048pJfGk) 61.37GBP
 	[Arctic Fox Switches 90pcs](https://www.aliexpress.com/item/1005010149555052.html?) 18.30GBP
-	TOTAL 217.86GBP
+	TOTAL 189.66GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [Retroid Pocket 4 Pro](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-4-handheld) 122GBP~
+	[RP4 Pro Grip](https://amzn.eu/d/0jdKGbmL) 15.99GBP
 - [ ] [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
 - [ ] [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP x2 (164GBP)
 - [ ] [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
 - [ ] [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
-- [ ] ## This leaves me with 1,575.01/3,000GBP.
-- [ ] I will then need to split 1,697.01GBP across the three months of Term #2; about 525GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,587.22/3,000GBP.
+- [ ] I will then need to split 1,587.22GBP across the three months of Term #2; about 529GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
