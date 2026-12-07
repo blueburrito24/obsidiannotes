@@ -195,7 +195,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,412.78GBP
+## Term #2<br>TOTAL 1,473.79GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -207,13 +207,12 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
-- [ ] [Retroid Pocket 4 Pro](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-4-handheld) 122GBP~
-	[RP4 Pro Grip](https://amzn.eu/d/0jdKGbmL) 15.99GBP
+- [ ] [Retroid Pocket 6 8G_STICK_TOP Light Purple + Transparent Grip](https://www.goretroid.com/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 199GBP~ (converted from 259USD)
 - [ ] [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
 - [ ] [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP x2 (164GBP)
 - [ ] [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
 - [ ] [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
-- [ ] ## This leaves me with 1,587.22/3,000GBP.
+- [ ] ## This leaves me with 1,526.21/3,000GBP.
 - [ ] I will then need to split 1,587.22GBP across the three months of Term #2; about 529GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
