@@ -62,7 +62,6 @@ kanban-plugin: board
 	> - [sh_figuposes Blast Charge effect](https://www.ebay.co.uk/itm/860188098505?) 2.99GBP
 	> - [sh_figuposes Black Flash effect](https://www.ebay.co.uk/itm/860155009179?) 5.99GBP
 	> - [sh_figuposes Impact Effect](https://www.ebay.co.uk/itm/860195181015?) 3.99GBP
-	> - [MEZCO ONE:12 COLLECTIVE Wolverine effect pieces](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m62393453699) 37.11GBP
 
 
 ## Recipes
