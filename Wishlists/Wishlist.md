@@ -39,15 +39,6 @@ kanban-plugin: board
 	> - [The Arabic and English Text of Al-Nawawi's Forty Hadith](https://salafibookstore.com/product/the-arabic-and-english-text-of-al-nawawis-forty-hadith/) 4.50GBP
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
-- [ ] >[!Figure accessories]-
-	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
-	> - [macro photography LED light with diffuser](https://www.aliexpress.com/item/1005009684942771.html?) 37.41GBP
-	> - [Ulanzi MT-08 Clip kit](https://www.aliexpress.com/item/4000262959653.html) 20.77GBP
-	> - [novelinks 6pcs 4"x6" photo storage boxes](https://amzn.eu/d/00wY1Jy1) 8.99GBP
-	> - [PuriPla Skateboard Model Set](https://www.nin-nin-game.com/en/miniatures/143281-puripla-figure-sports-figure-skateboard-plastic-model-dig-.html) 13.51GBP
-	> - Hasegawa 1/12 Motorcycle Model Sets, typically 20GBP~
-	> - [fahrulstore35 S8 (backpack & skateboard)](https://fahrulstore35.bigcartel.com/product/s8) 14USD
-	> - [fahrulstore35 S5 (backpack)](https://fahrulstore35.bigcartel.com/product/s5) 9USD
 
 
 ## Recipes
@@ -176,7 +167,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,324.63GBP
+## Term #2<br>TOTAL 1,025.40GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -190,12 +181,8 @@ kanban-plugin: board
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Light Purple + Transparent Grip](https://www.goretroid.com/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 187GBP~ (converted from 244USD)
 	[purple grip](https://amzn.eu/d/01FDvxD6) 22.99GBP
-- [ ] [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
-- [ ] [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP
-- [ ] [SH FIGUARTS MARVEL TECH-ON AVENGERS Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m97711778301) 38.91GBP
-- [ ] [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man](https://zenmarket.jp/product.aspx?shop=rakuten&itemCode=otakarasouko%3A10414176) 59.32GBP
-- [ ] ## This leaves me with 1,675.37/3,000GBP.
-- [ ] I will then need to split 1,686.36GBP across the three months of Term #2; about 562GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,974.6/3,000GBP.
+- [ ] I will then need to split 1,974.6GBP across the three months of Term #2; about 658GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
