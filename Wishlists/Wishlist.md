@@ -39,11 +39,6 @@ kanban-plugin: board
 	> - [The Arabic and English Text of Al-Nawawi's Forty Hadith](https://salafibookstore.com/product/the-arabic-and-english-text-of-al-nawawis-forty-hadith/) 4.50GBP
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
-- [ ] >[!Figures]-
-	> - [Sentinel RE:EDIT War Machine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=dYCmx63GiE9s6nnLcUevTB) 27.39GBP
-	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man](https://zenmarket.jp/product.aspx?shop=rakuten&itemCode=otakarasouko%3A10414176) 59.32GBP
-	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m97711778301) 38.91GBP
-	> - [Gene Interference Series QK-ST-002 Model](https://www.aliexpress.com/item/1005011940998366.html?) 36.49GBP
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
 	> - [macro photography LED light with diffuser](https://www.aliexpress.com/item/1005009684942771.html?) 37.41GBP
@@ -53,15 +48,6 @@ kanban-plugin: board
 	> - Hasegawa 1/12 Motorcycle Model Sets, typically 20GBP~
 	> - [fahrulstore35 S8 (backpack & skateboard)](https://fahrulstore35.bigcartel.com/product/s8) 14USD
 	> - [fahrulstore35 S5 (backpack)](https://fahrulstore35.bigcartel.com/product/s5) 9USD
-	> - [SHF style display stands](https://www.aliexpress.com/item/1005007197618662.html?) 10.09GBP for 10pcs
-	> - [Revoltech Expansion Pack Vol 1](https://www.aliexpress.com/item/1005010608693434.html?) 25.29GBP
-	> - [1/12 scale blast effects 4pcs](https://www.aliexpress.com/item/1005012785426038.html?) 9.29GBP per set + 5.21GBP shipping
-	> - [1/12 scale long beam effect](https://www.aliexpress.com/item/1005013213784367.html?) 4.99GBP per piece
-	> - [sh_figuposes Optic Blast effect](https://www.ebay.co.uk/itm/860191417538?) 15.99GBP
-	> - [sh_figuposes Death Beam effect](https://www.ebay.co.uk/itm/860188063943?) 4.99GBP
-	> - [sh_figuposes Blast Charge effect](https://www.ebay.co.uk/itm/860188098505?) 2.99GBP
-	> - [sh_figuposes Black Flash effect](https://www.ebay.co.uk/itm/860155009179?) 5.99GBP
-	> - [sh_figuposes Impact Effect](https://www.ebay.co.uk/itm/860195181015?) 3.99GBP
 
 
 ## Recipes
@@ -190,7 +176,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,473.79GBP
+## Term #2<br>TOTAL 1,313.64GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -204,11 +190,11 @@ kanban-plugin: board
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Light Purple + Transparent Grip](https://www.goretroid.com/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 199GBP~ (converted from 259USD)
 - [ ] [SEXYICE Locust](https://hsunnytoy.com/en-gb/products/locust?variant=50301757522215) 110GBP
-- [ ] [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP x2 (164GBP)
-- [ ] [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
-- [ ] [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
-- [ ] ## This leaves me with 1,526.21/3,000GBP.
-- [ ] I will then need to split 1,526.21GBP across the three months of Term #2; about 508GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [SEXYICE TROY 021](https://hsunnytoy.com/en-gb/products/sexy-ice-2019-cre-series-neuron-tech-manikin-bioroid-troy-021) 82GBP
+- [ ] [SH FIGUARTS MARVEL TECH-ON AVENGERS Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m97711778301) 38.91GBP
+- [ ] [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man](https://zenmarket.jp/product.aspx?shop=rakuten&itemCode=otakarasouko%3A10414176) 59.32GBP
+- [ ] ## This leaves me with 1,686.36/3,000GBP.
+- [ ] I will then need to split 1,686.36GBP across the three months of Term #2; about 562GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
