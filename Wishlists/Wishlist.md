@@ -12,8 +12,6 @@ kanban-plugin: board
 - [ ] ["In 2099... This Shirt is Blue!!!" Tee](https://httpswwwteepubliccomstoresgodzillamendoza.dashery.com/products/46407526-in-2099-this-shirt-is-blue-t-shirt) 25USD
 - [ ] [Gulikit TT Max](https://amzn.eu/d/02dEtSNI) 69.99GBP per controller
 - [ ] [8BitDo Ultimate 2C Bluetooth](https://amzn.eu/d/01gNGEv8) 24.98GBP per controller; cheap, can buy multiple
-- [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
-- [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] >[!Games]-
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
 	> - [CONTROL Ultimate Edition](https://www.loaded.com/control-ultimate-edition-pc-steam) 5.99GBP
@@ -166,21 +164,23 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,023.23GBP
+## Term #2<br>TOTAL 1,247.22GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
+- [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
 - [ ] [Keychron K8 Pro](https://amzn.eu/d/0hVSLBl1) 59.99GBP
 	[Arctic Fox Switches 90pcs](https://www.aliexpress.com/item/1005010149555052.html?) 18.30GBP
 	TOTAL 78.29GBP
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
+- [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Light Purple + Transparent Grip](https://www.goretroid.com/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 187GBP~ (converted from 244USD)
 	[purple grip](https://amzn.eu/d/01FDvxD6) 22.99GBP
-- [ ] ## This leaves me with 1,976.77/3,000GBP.
-- [ ] I will then need to split 1,926.77GBP across the three months of Term #2; about 642GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,752.78/3,000GBP.
+- [ ] I will then need to split 1,752.78GBP across the three months of Term #2; about 584GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
