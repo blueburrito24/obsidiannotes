@@ -40,13 +40,9 @@ kanban-plugin: board
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
 - [ ] >[!Figures]-
-	> - [Sentinel MARVEL Fighting Armor Iron Spider (Miles Morales)](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JGNR2ZGTkRFLP4ZchQcBb) 50.87GBP
-	> - [Sentinel MARVEL Fighting Armor Wolverine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m36948773161) 44.89GBP
-	> - [Sentinel MARVEL Fighting Armor Deadpool](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=2JYTwuhyskDC6ajMxZG9EC) 45.26GBP
 	> - [Sentinel RE:EDIT War Machine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=dYCmx63GiE9s6nnLcUevTB) 27.39GBP
 	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Iron Man](https://zenmarket.jp/product.aspx?shop=rakuten&itemCode=otakarasouko%3A10414176) 59.32GBP
 	> - [SH FIGUARTS MARVEL TECH-ON AVENGERS Captain America](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m97711778301) 38.91GBP
-	> - [Revoltech Tokusatsu Iron Man bundle; Mark 1, Mark 2, Mark 3, Mark 5, War Machine](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m72718799457) 104.56GBP
 	> - [Gene Interference Series QK-ST-002 Model](https://www.aliexpress.com/item/1005011940998366.html?) 36.49GBP
 - [ ] >[!Figure accessories]-
 	> - [Amazon Basics Phone Tripod](https://amzn.eu/d/01hyvCbq) 8.30GBP
@@ -213,7 +209,7 @@ kanban-plugin: board
 - [ ] [SENTINEL RE:EDIT Iron Man Hulkbuster](https://www.amiami.com/eng/detail/?gcode=FIGURE-012291-R) 181.39GBP
 - [ ] [20pcs LR-41 cell batteries](https://amzn.eu/d/0fB5BzcX) 3.99GBP for Hulkbuster
 - [ ] ## This leaves me with 1,526.21/3,000GBP.
-- [ ] I will then need to split 1,587.22GBP across the three months of Term #2; about 529GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] I will then need to split 1,526.21GBP across the three months of Term #2; about 508GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
