@@ -10,8 +10,6 @@ kanban-plugin: board
 	^ 101.96GBP per term
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
 - [ ] ["In 2099... This Shirt is Blue!!!" Tee](https://httpswwwteepubliccomstoresgodzillamendoza.dashery.com/products/46407526-in-2099-this-shirt-is-blue-t-shirt) 25USD
-- [ ] [8BitDo Ultimate 2 Wireless](https://amzn.eu/d/09TK1uNH) 51.71GBP
-	[GameSir Nova](https://amzn.eu/d/0eIPBr3k) 35.99GBP, buy 3 in various colours for multiplayer
 - [ ] >[!Games]-
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
 	> - [CONTROL Ultimate Edition](https://www.loaded.com/control-ultimate-edition-pc-steam) 5.99GBP
@@ -164,7 +162,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,244.12GBP
+## Term #2<br>TOTAL 1,403.80GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -177,10 +175,13 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
+- [ ] [8BitDo Ultimate 2 Wireless](https://amzn.eu/d/09TK1uNH) 51.71GBP
+	[GameSir Nova](https://amzn.eu/d/0eIPBr3k) 35.99GBP, buy 3 in various colours for multiplayer
+	^ 159.68GBP total
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Light Purple + Purple Grip](https://www.goretroid.com/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 199GBP~ (converted from 259USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
-- [ ] ## This leaves me with 1,755.88/3,000GBP.
-- [ ] I will then need to split 1,755.88GBP across the three months of Term #2; about 585GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,596.20/3,000GBP.
+- [ ] I will then need to split 1,596.20GBP across the three months of Term #2; about 532GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
