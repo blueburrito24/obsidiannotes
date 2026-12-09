@@ -10,8 +10,8 @@ kanban-plugin: board
 	^ 101.96GBP per term
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
 - [ ] ["In 2099... This Shirt is Blue!!!" Tee](https://httpswwwteepubliccomstoresgodzillamendoza.dashery.com/products/46407526-in-2099-this-shirt-is-blue-t-shirt) 25USD
-- [ ] [Gulikit TT Max](https://amzn.eu/d/02dEtSNI) 69.99GBP per controller
-- [ ] [8BitDo Ultimate 2C Bluetooth](https://amzn.eu/d/01gNGEv8) 24.98GBP per controller; cheap, can buy multiple
+- [ ] [8BitDo Ultimate 2 Wireless](https://amzn.eu/d/09TK1uNH) 51.71GBP
+	[GameSir Nova Lite](https://amzn.eu/d/0adeF1qo) 17.99GBP, buy 3 in various colours for multiplayer
 - [ ] >[!Games]-
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
 	> - [CONTROL Ultimate Edition](https://www.loaded.com/control-ultimate-edition-pc-steam) 5.99GBP
