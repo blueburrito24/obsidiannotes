@@ -162,14 +162,14 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,433.78GBP
+## Term #2<br>TOTAL 1,421.88GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 - [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
 - [ ] [Keychron K8 Pro](https://amzn.eu/d/0hVSLBl1) 59.99GBP
-	[HMX Egg Yolk Switches 90pcs](https://www.aliexpress.com/item/1005012627115306.html?) 26.19GBP
-	TOTAL 86.18GBP
+	[Invyr Holy Pandas, 55gf-90pcs](https://www.aliexpress.com/item/1005012085076766.html?) 14.29GBP
+	TOTAL 74.28GBP
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
@@ -181,8 +181,8 @@ kanban-plugin: board
 	^ 189.66GBP total
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Light Purple + Purple Grip](https://www.goretroid.com/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 199GBP~ (converted from 259USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
-- [ ] ## This leaves me with 1,566.22/3,000GBP.
-- [ ] I will then need to split 1,566.22GBP across the three months of Term #2; about 522GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,578.12/3,000GBP.
+- [ ] I will then need to split 1,578.12GBP across the three months of Term #2; about 526GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
