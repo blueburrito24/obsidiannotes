@@ -34,6 +34,7 @@ kanban-plugin: board
 	> - [The Arabic and English Text of Al-Nawawi's Forty Hadith](https://salafibookstore.com/product/the-arabic-and-english-text-of-al-nawawis-forty-hadith/) 4.50GBP
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
+	> - [An-Nasihah Islamic Curriculum Books](https://an-nasihah.com/products/) 6-13GBP per book
 
 
 ## Recipes
@@ -167,7 +168,7 @@ kanban-plugin: board
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 - [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
-- [ ] [Keychron K8 Pro White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 88GBP~ (converted from 124.99USD)
+- [ ] [Keychron K8 Pro White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903884377) 88GBP~ (converted from 124.99USD)
 	[Invyr Holy Pandas, 55gf-90pcs](https://www.aliexpress.com/item/1005012085076766.html?) 14.29GBP
 	TOTAL 102.29GBP
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
@@ -175,14 +176,14 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
-- [ ] [8BitDo Ultimate 2 Wireless](https://amzn.eu/d/09TK1uNH) 51.71GBP
-	[GameSir Nova](https://amzn.eu/d/0eIPBr3k) 35.99GBP, buy 3 in various colours for multiplayer
+- [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/09TK1uNH) 51.71GBP
+	[GameSir Nova](https://amzn.eu/d/0eIPBr3k) 35.99GBP, buy 3 for multiplayer
 	[Controller charging station](https://amzn.eu/d/00Cmy4Wn) 14.99GBP x2
 	^ 189.66GBP total
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Light Purple + Purple Grip](https://www.goretroid.com/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 199GBP~ (converted from 259USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
 - [ ] ## This leaves me with 1,550.11/3,000GBP.
-- [ ] I will then need to split 1,578.12GBP across the three months of Term #2; about 526GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] I will then need to split 1,550.11GBP across the three months of Term #2; about 516GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
