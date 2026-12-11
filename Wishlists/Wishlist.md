@@ -24,6 +24,22 @@ kanban-plugin: board
 	> - [CLANNAD](https://store.steampowered.com/app/324160/CLANNAD/) 37.99GBP
 	> - [Sakura no Uta](https://store.steampowered.com/app/4818880/Sakura_no_Uta_To_Dance_Over_the_Cherry_Blossoms/) (Releases Dec 17)
 	> - [planeterian HD](https://store.steampowered.com/app/623080/planetarian_HD/) 6.99GBP
+	> - [Windblown](https://store.steampowered.com/app/1911610/Windblown/) 21.99GBP
+	> - [Witcher 3](https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered?snr=1_25_4__318) 39.99GBP (wait for sale)
+	> - [Marvel's Iron Man](https://store.steampowered.com/app/2494670/Marvels_Iron_Man?snr=1_25_4__318) (Releases 2027)
+	> - [Phantom Blade Zero](https://store.steampowered.com/app/4115450/Phantom_Blade_Zero?snr=1_25_4__318) 49.99GBP
+	> - [CLUTCH](https://store.steampowered.com/app/3061930/CLUTCH?snr=1_25_4__318) 49.99GBP
+	> - [EXODUS](https://store.steampowered.com/app/3230960/EXODUS?snr=1_25_4__318) 59.99GBP
+	> - [Kingdom Hearts HD 1.5+2.5 REMIX](https://www.loaded.com/kingdom-hearts-hd-1-5-2-5-remix-pc-ww-steam) 14.09GBP
+	> - [Kingdom Hearts HD 2.8 Final Chapter Prologue](https://www.loaded.com/kingdom-hearts-hd-2-8-final-chapter-prologue-pc-ww-steam) 30.99GBP
+	> - [Kingdom Hearts III + Re Mind](https://www.loaded.com/kingdom-hearts-iii-re-mind-dlc-pc-ww-steam)
+	> - [Kingdom Hearts IV](https://store.steampowered.com/app/3216600/KINGDOM_HEARTS_IV?snr=1_25_4__318) (Releases in 2027)
+	> - [STAR WARS Jedi: Fallen Order](https://store.steampowered.com/app/1172380/STAR_WARS_Jedi_Fallen_Order?snr=1_25_4__318) 34.99GBP
+	> - [Mina the Hollower](https://store.steampowered.com/app/1875580/Mina_the_Hollower?snr=1_25_4__318) 17.75GBP
+	> - [Spyro Reignited Trilogy](https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy?snr=1_25_4__318) 34.99GBP
+	> - [Slay the Spire](https://www.loaded.com/slay-the-spire-steam-pc) 5.19GBP
+	> - [Bioshock Remastered](https://www.loaded.com/bioshock-remastered-pc-steam) 2.79GBP
+	> - [Sundown](https://store.steampowered.com/app/4316620/SUNDOWN?snr=1_25_4__318) (Info TBA)
 - [ ] >[!Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
