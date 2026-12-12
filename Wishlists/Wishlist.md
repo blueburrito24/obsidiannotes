@@ -185,7 +185,7 @@ kanban-plugin: board
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 - [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
 - [ ] [Keychron K8 Pro White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903884377) 88GBP~ (converted from 124.99USD)
-	[Invyr Holy Pandas, 55gf-90pcs](https://www.aliexpress.com/item/1005012085076766.html?) 14.29GBP
+	[Holy Pandas, 55gf-90pcs](https://www.aliexpress.com/item/1005012085076766.html?) 14.29GBP
 	TOTAL 102.29GBP
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 129.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
