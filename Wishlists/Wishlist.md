@@ -192,7 +192,7 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
-- [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/09TK1uNH) 51.71GBP
+- [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/00NjDEnA) 51.71GBP
 	[GameSir Nova](https://amzn.eu/d/0eIPBr3k) 35.99GBP, buy 3 for multiplayer
 	[Controller charging station](https://amzn.eu/d/00Cmy4Wn) 14.99GBP x2
 	^ 189.66GBP total
