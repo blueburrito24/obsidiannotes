@@ -31,9 +31,6 @@ kanban-plugin: board
 	> - [CLUTCH](https://store.steampowered.com/app/3061930/CLUTCH?snr=1_25_4__318) 49.99GBP
 	> - [EXODUS](https://store.steampowered.com/app/3230960/EXODUS?snr=1_25_4__318) 59.99GBP
 	> - [Kingdom Hearts HD 1.5+2.5 REMIX](https://www.loaded.com/kingdom-hearts-hd-1-5-2-5-remix-pc-ww-steam) 14.09GBP
-	> - [Kingdom Hearts HD 2.8 Final Chapter Prologue](https://www.loaded.com/kingdom-hearts-hd-2-8-final-chapter-prologue-pc-ww-steam) 30.99GBP
-	> - [Kingdom Hearts III + Re Mind](https://www.loaded.com/kingdom-hearts-iii-re-mind-dlc-pc-ww-steam)
-	> - [Kingdom Hearts IV](https://store.steampowered.com/app/3216600/KINGDOM_HEARTS_IV?snr=1_25_4__318) (Releases in 2027)
 	> - [STAR WARS Jedi: Fallen Order](https://store.steampowered.com/app/1172380/STAR_WARS_Jedi_Fallen_Order?snr=1_25_4__318) 34.99GBP
 	> - [Mina the Hollower](https://store.steampowered.com/app/1875580/Mina_the_Hollower?snr=1_25_4__318) 17.75GBP
 	> - [Spyro Reignited Trilogy](https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy?snr=1_25_4__318) 34.99GBP
