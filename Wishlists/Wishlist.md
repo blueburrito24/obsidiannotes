@@ -175,7 +175,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,457.41GBP
+## Term #2<br>TOTAL 1,408.40GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -190,12 +190,13 @@ kanban-plugin: board
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 	[8BitDo Ultimate 2 Wireless White](https://amzn.eu/d/02JRB5X1) 49.99GBP
-	[Controller charging station](https://amzn.eu/d/00Cmy4Wn) 14.99GBP
-	^ 109.18GBP total
+	[8BitDo Zero 2 Pink](https://amzn.eu/d/0gDZzMRN) 18GBP X2
+	[Controller charging station](https://amzn.eu/d/00Cmy4Wn) 14.99GBP X2
+	^ 160.17GBP total
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Silver + Translucent Grip](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837257440) 199GBP~ (converted from 259USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
-- [ ] ## This leaves me with 1,642.59/3,000GBP.
-- [ ] I will then need to split 1,642.59GBP across the three months of Term #2; about 547GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,591.60/3,000GBP.
+- [ ] I will then need to split 1,642.59GBP across the three months of Term #2; about 530GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
