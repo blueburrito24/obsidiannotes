@@ -192,7 +192,7 @@ kanban-plugin: board
 	[8BitDo Ultimate 2 Wireless White](https://amzn.eu/d/02JRB5X1) 49.99GBP
 	[Controller charging station](https://amzn.eu/d/00Cmy4Wn) 14.99GBP
 	^ 109.18GBP total
-- [ ] [Retroid Pocket 6 8G_STICK_TOP Silver + Translucent Grip](https://www.goretroid.com/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 199GBP~ (converted from 259USD)
+- [ ] [Retroid Pocket 6 8G_STICK_TOP Silver + Translucent Grip](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837257440) 199GBP~ (converted from 259USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
 - [ ] ## This leaves me with 1,642.59/3,000GBP.
 - [ ] I will then need to split 1,642.59GBP across the three months of Term #2; about 547GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
