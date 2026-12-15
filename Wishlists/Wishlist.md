@@ -9,8 +9,11 @@ kanban-plugin: board
 - [ ] [the gym group, one stop, off-peak hours](https://www.thegymgroup.com/find-a-gym/birmingham-gyms/birmingham-perry-barr/) 26.99GBP/month
 	^ 101.96GBP per term
 - [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
+- [ ] [Bleach OP1 Tee](https://www.saitoszx.store/products/op-1-tee) 37GBP
 - [ ] [Blue Samurai Tee](https://morphwears.com/products/the-blue-samurai?variant=60673271234905) 24.99GBP
 - [ ] [Red Samurai Tee](https://morphwears.com/products/the-red-samurai) 24.99GBP
+- [ ] [Grey sports joggers](https://www2.hm.com/en_gb/productpage.1337511004.html) 37.99GBP
+- [ ] [Flannel trousers](https://www2.hm.com/en_gb/productpage.1304098009.html) 22.99GBP
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
 - [ ] >[!Games]-
 	> - [The Typing of the Dead: Overkill Collection](https://www.loaded.com/the-typing-of-the-dead-overkill-collection-pc-steam) 4.19GBP
