@@ -10,6 +10,7 @@ kanban-plugin: board
 	^ 101.96GBP per term
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
 - [ ] >[!Games]-
+	> - [The Typing of the Dead: Overkill Collection](https://www.loaded.com/the-typing-of-the-dead-overkill-collection-pc-steam) 4.19GBP
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
 	> - [CONTROL Ultimate Edition](https://www.loaded.com/control-ultimate-edition-pc-steam) 5.99GBP
 	> - [FINAL FANTASY VII REMAKE INTERGRADE](https://www.loaded.com/final-fantasy-vii-remake-intergrade-pc-steam-eu) 9.79GBP
