@@ -8,7 +8,10 @@ kanban-plugin: board
 
 - [ ] [the gym group, one stop, off-peak hours](https://www.thegymgroup.com/find-a-gym/birmingham-gyms/birmingham-perry-barr/) 26.99GBP/month
 	^ 101.96GBP per term
+- [ ] [Super Mario Spiny Shell Large Soft Toy](https://store.nintendo.com/en-gb/spiny-shell-large-soft-toy-super-mario-000000000010020183) 33.99GBP
 - [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
+- [ ] [The Legend of Zelda Heart Container Large Soft Toy](https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195) 33.99GBP
+- [ ] [The Legend of Zelda: Tears of the Kingdom Bomb Flower Pouch](https://store.nintendo.com/en-gb/the-legend-of-zelda-tears-of-the-kingdom-bomb-flower-pouch-000000000010017466) 20.99GBP
 - [ ] [Bleach OP1 Tee](https://www.saitoszx.store/products/op-1-tee) 37GBP
 - [ ] [Blue Samurai Tee](https://morphwears.com/products/the-blue-samurai?variant=60673271234905) 24.99GBP
 - [ ] [Red Samurai Tee](https://morphwears.com/products/the-red-samurai) 24.99GBP
