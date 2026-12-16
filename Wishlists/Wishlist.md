@@ -9,9 +9,8 @@ kanban-plugin: board
 - [ ] [the gym group, one stop, off-peak hours](https://www.thegymgroup.com/find-a-gym/birmingham-gyms/birmingham-perry-barr/) 26.99GBP/month
 	^ 101.96GBP per term
 - [ ] [Super Mario Spiny Shell Large Soft Toy](https://store.nintendo.com/en-gb/spiny-shell-large-soft-toy-super-mario-000000000010020183) 33.99GBP
-- [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
 - [ ] [The Legend of Zelda Heart Container Large Soft Toy](https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195) 33.99GBP
-- [ ] [The Legend of Zelda: Tears of the Kingdom Bomb Flower Pouch](https://store.nintendo.com/en-gb/the-legend-of-zelda-tears-of-the-kingdom-bomb-flower-pouch-000000000010017466) 20.99GBP
+- [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
 - [ ] >[!Games]-
 	> - [The Typing of the Dead: Overkill Collection](https://www.loaded.com/the-typing-of-the-dead-overkill-collection-pc-steam) 4.19GBP
@@ -199,7 +198,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,448.86GBP
+## Term #2<br>TOTAL 1,469.85GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -223,8 +222,9 @@ kanban-plugin: board
 	^ 186.03GBP total
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Purple](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837257440) 190GBP~ (converted from 244USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
-- [ ] ## This leaves me with 1,551.14/3,000GBP.
-- [ ] I will then need to split 1,551.14GBP across the three months of Term #2; about 517GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [The Legend of Zelda: Tears of the Kingdom Bomb Flower Pouch](https://store.nintendo.com/en-gb/the-legend-of-zelda-tears-of-the-kingdom-bomb-flower-pouch-000000000010017466) 20.99GBP
+- [ ] ## This leaves me with 1,530.15/3,000GBP.
+- [ ] I will then need to split 1,530.15GBP across the three months of Term #2; about 510GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
