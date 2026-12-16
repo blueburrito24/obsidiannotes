@@ -12,11 +12,6 @@ kanban-plugin: board
 - [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
 - [ ] [The Legend of Zelda Heart Container Large Soft Toy](https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195) 33.99GBP
 - [ ] [The Legend of Zelda: Tears of the Kingdom Bomb Flower Pouch](https://store.nintendo.com/en-gb/the-legend-of-zelda-tears-of-the-kingdom-bomb-flower-pouch-000000000010017466) 20.99GBP
-- [ ] [Bleach OP1 Tee](https://www.saitoszx.store/products/op-1-tee) 37GBP
-- [ ] [Blue Samurai Tee](https://morphwears.com/products/the-blue-samurai?variant=60673271234905) 24.99GBP
-- [ ] [Red Samurai Tee](https://morphwears.com/products/the-red-samurai) 24.99GBP
-- [ ] [Grey sports joggers](https://www2.hm.com/en_gb/productpage.1337511004.html) 37.99GBP
-- [ ] [Flannel trousers](https://www2.hm.com/en_gb/productpage.1304098009.html) 22.99GBP
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
 - [ ] >[!Games]-
 	> - [The Typing of the Dead: Overkill Collection](https://www.loaded.com/the-typing-of-the-dead-overkill-collection-pc-steam) 4.19GBP
@@ -57,6 +52,25 @@ kanban-plugin: board
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
 	> - [An-Nasihah Islamic Curriculum Books](https://an-nasihah.com/products/) 6-13GBP per book
+
+
+## Clothes
+
+- [ ] [Archivis Red & Burgundy Stripe Zip-through Hoodie](https://www.urbanoutfitters.com/en-gb/shop/archivis-red-burgundy-stripe-zip-through-hoodie?color=060&type=REGULAR&size=XL&quantity=1) 62GBP
+- [ ] [Bleach OP1 Tee](https://www.saitoszx.store/products/op-1-tee) 37GBP
+- [ ] [Blue Samurai Tee](https://morphwears.com/products/the-blue-samurai?variant=60673271234905) 24.99GBP
+- [ ] [Red Samurai Tee](https://morphwears.com/products/the-red-samurai) 24.99GBP
+- [ ] [iets frans... Otis Double Layer T-Shirt](https://www.urbanoutfitters.com/en-gb/shop/iets-frans-otis-double-layer-t-shirt2?color=040&type=REGULAR&size=XL&quantity=1) 40GBP
+- [ ] [Oakley Black Elipse Web Belt](https://www.urbanoutfitters.com/en-gb/shop/oakley-black-ellipse-web-belt2?color=001) 34GBP
+- [ ] [Grey sports joggers](https://www2.hm.com/en_gb/productpage.1337511004.html) 37.99GBP
+- [ ] [Flannel trousers](https://www2.hm.com/en_gb/productpage.1304098009.html) 22.99GBP
+- [ ] [Straight Leg Camo Joggers](https://www.boohooman.com/product/boohooman-straight-leg-camo-joggers_cmm28514?colour=camo) 28GBP
+- [ ] [UO Blue Stripe Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-blue-stripe-crew-socks?color=040) 7GBP
+- [ ] [UO Hokusai Great Wave Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-hokusai-great-wave-crew-socks?color=011) 7GBP
+- [ ] [UO Grey Grunge Stripe Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-grey-grunge-stripe-crew-socks?color=004) 7GBP
+- [ ] [iets frans... Ice Pink Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/iets-frans-ice-pink-crew-socks2?color=066) 7GBP
+- [ ] [Nike Court Vision Low Sneakers](https://www.sportsdirect.com/nike-mens-court-vision-next-nature-low-top-trainers-161056#colcode=16105683) 60GBP
+- [ ] [Nike Low-Top Royal/White Trainers](https://www.sportsdirect.com/nike-mens-low-top-trainers-111291#colcode=11129101) 55GBP
 
 
 ## Recipes
@@ -238,6 +252,6 @@ kanban-plugin: board
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,true,true,false,false,false,false],"lane-width":500}
+{"kanban-plugin":"board","list-collapse":[false,false,true,true,false,false,false,false],"lane-width":500}
 ```
 %%
