@@ -199,7 +199,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,469.85GBP
+## Term #2<br>TOTAL 1,328.02GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -215,17 +215,11 @@ kanban-plugin: board
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
-	[8BitDo Ultimate 2 Wireless White](https://amzn.eu/d/02JRB5X1) 49.99GBP
-	[8BitDo Micro Controller](https://amzn.eu/d/0hYOV1d6) 21.44GBP X2
-	[Controller charging station](https://amzn.eu/d/00Cmy4Wn) 14.99GBP X2
-	[Anker Dual-USB Charger](https://amzn.eu/d/0ir3chhc) 11.99GBP
-	[UGREEN USB-Hub](https://amzn.eu/d/0cszPoWK) 6.99GBP
-	^ 186.03GBP total
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Purple](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837257440) 190GBP~ (converted from 244USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
 - [ ] [The Legend of Zelda: Tears of the Kingdom Bomb Flower Pouch](https://store.nintendo.com/en-gb/the-legend-of-zelda-tears-of-the-kingdom-bomb-flower-pouch-000000000010017466) 20.99GBP
-- [ ] ## This leaves me with 1,530.15/3,000GBP.
-- [ ] I will then need to split 1,530.15GBP across the three months of Term #2; about 510GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,671.98/3,000GBP.
+- [ ] I will then need to split 1,671.98GBP across the three months of Term #2; about 557GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
