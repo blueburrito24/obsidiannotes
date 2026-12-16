@@ -207,7 +207,7 @@ kanban-plugin: board
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Silver](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837257440) 190GBP~ (converted from 244USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
 - [ ] ## This leaves me with 1,551.14/3,000GBP.
-- [ ] I will then need to split 1,542.14GBP across the three months of Term #2; about 514GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] I will then need to split 1,551.14GBP across the three months of Term #2; about 517GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
