@@ -51,8 +51,6 @@ kanban-plugin: board
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
 	> - [An-Nasihah Islamic Curriculum Books](https://an-nasihah.com/products/) 6-13GBP per book
-- [ ] [Chuwi MiniBook X U300](https://eu.chuwi.com/products/minibook-x-u300) 392GBP~ (converted from 469EUR)
-- [ ] [MoKo 11in Tablet Bag](https://amzn.eu/d/01CevlMk) 19.99GBP
 
 
 ## Clothes
@@ -226,6 +224,8 @@ kanban-plugin: board
 
 - [ ] During this term I want to save 2,000GBP of my 3,100GBP.
 - [ ] There isn't much to do in the third term so I would just put the 2,000GBP away in my savings, spend as I need to from the leftover 1,100GBP during the term and afterwards put away whatever is left.
+- [ ] [Chuwi MiniBook X U300](https://eu.chuwi.com/products/minibook-x-u300) 392GBP~ (converted from 469EUR)
+- [ ] [MoKo 11in Tablet Bag](https://amzn.eu/d/01CevlMk) 19.99GBP
 
 
 ***
