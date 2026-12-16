@@ -43,7 +43,7 @@ kanban-plugin: board
 	> - [Slay the Spire](https://www.loaded.com/slay-the-spire-steam-pc) 5.19GBP
 	> - [Bioshock Remastered](https://www.loaded.com/bioshock-remastered-pc-steam) 2.79GBP
 	> - [Sundown](https://store.steampowered.com/app/4316620/SUNDOWN?snr=1_25_4__318) (Info TBA)
-- [ ] >[!Books]-
+- [ ] >[!Islamic Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
 	> - [Ibn Taymiyyah on Divine Simplicity](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-divine-simplicity) 10GBP
