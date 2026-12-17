@@ -54,10 +54,8 @@ kanban-plugin: board
 
 - [ ] [Archivis Red & Burgundy Stripe Zip-through Hoodie](https://www.urbanoutfitters.com/en-gb/shop/archivis-red-burgundy-stripe-zip-through-hoodie?color=060&type=REGULAR&size=XL&quantity=1) 62GBP
 - [ ] [Archivis Grunge Stripe Long Sleeve Henley Tee](https://www.urbanoutfitters.com/en-gb/shop/archivis-grunge-stripe-long-sleeve-henley-tee?color=050&searchparams=q=archivis&type=REGULAR&quantity=1&size=XL) 38GBP
-- [ ] [Bleach OP1 Tee](https://www.saitoszx.store/products/op-1-tee) 37GBP
 - [ ] [Blue Samurai Tee](https://morphwears.com/products/the-blue-samurai?variant=60673271234905) 24.99GBP
 - [ ] [Red Samurai Tee](https://morphwears.com/products/the-red-samurai) 24.99GBP
-- [ ] [Oakley Black Elipse Web Belt](https://www.urbanoutfitters.com/en-gb/shop/oakley-black-ellipse-web-belt2?color=001) 34GBP
 - [ ] [Flannel trousers](https://www2.hm.com/en_gb/productpage.1304098009.html) 22.99GBP
 - [ ] [Straight Leg Camo Joggers](https://www.boohooman.com/product/boohooman-straight-leg-camo-joggers_cmm28514?colour=camo) 28GBP
 - [ ] [iets frans Harri Black & Red Panel Joggers](https://www.urbanoutfitters.com/en-gb/shop/iets-frans-harri-black-red-panel-joggers?color=001&type=REGULAR&size=L&quantity=1) 52GBP
@@ -65,7 +63,6 @@ kanban-plugin: board
 - [ ] [UO Hokusai Great Wave Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-hokusai-great-wave-crew-socks?color=011) 7GBP
 - [ ] [UO Grey Grunge Stripe Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-grey-grunge-stripe-crew-socks?color=004) 7GBP
 - [ ] [iets frans... Ice Pink Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/iets-frans-ice-pink-crew-socks2?color=066) 7GBP
-- [ ] [Nike Court Vision Low Sneakers](https://www.sportsdirect.com/nike-mens-court-vision-next-nature-low-top-trainers-161056#colcode=16105683) 60GBP
 - [ ] [Nike Low-Top Royal/White Trainers](https://www.sportsdirect.com/nike-mens-low-top-trainers-111291#colcode=11129101) 55GBP
 
 
