@@ -53,14 +53,14 @@ kanban-plugin: board
 ## Clothes
 
 - [ ] [Archivis Red & Burgundy Stripe Zip-through Hoodie](https://www.urbanoutfitters.com/en-gb/shop/archivis-red-burgundy-stripe-zip-through-hoodie?color=060&type=REGULAR&size=XL&quantity=1) 62GBP
+- [ ] [Archivis Grunge Stripe Long Sleeve Henley Tee](https://www.urbanoutfitters.com/en-gb/shop/archivis-grunge-stripe-long-sleeve-henley-tee?color=050&searchparams=q=archivis&type=REGULAR&quantity=1&size=XL) 38GBP
 - [ ] [Bleach OP1 Tee](https://www.saitoszx.store/products/op-1-tee) 37GBP
 - [ ] [Blue Samurai Tee](https://morphwears.com/products/the-blue-samurai?variant=60673271234905) 24.99GBP
 - [ ] [Red Samurai Tee](https://morphwears.com/products/the-red-samurai) 24.99GBP
-- [ ] [iets frans... Otis Double Layer T-Shirt](https://www.urbanoutfitters.com/en-gb/shop/iets-frans-otis-double-layer-t-shirt2?color=040&type=REGULAR&size=XL&quantity=1) 40GBP
 - [ ] [Oakley Black Elipse Web Belt](https://www.urbanoutfitters.com/en-gb/shop/oakley-black-ellipse-web-belt2?color=001) 34GBP
-- [ ] [Grey sports joggers](https://www2.hm.com/en_gb/productpage.1337511004.html) 37.99GBP
 - [ ] [Flannel trousers](https://www2.hm.com/en_gb/productpage.1304098009.html) 22.99GBP
 - [ ] [Straight Leg Camo Joggers](https://www.boohooman.com/product/boohooman-straight-leg-camo-joggers_cmm28514?colour=camo) 28GBP
+- [ ] [iets frans Harri Black & Red Panel Joggers](https://www.urbanoutfitters.com/en-gb/shop/iets-frans-harri-black-red-panel-joggers?color=001&type=REGULAR&size=L&quantity=1) 52GBP
 - [ ] [UO Blue Stripe Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-blue-stripe-crew-socks?color=040) 7GBP
 - [ ] [UO Hokusai Great Wave Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-hokusai-great-wave-crew-socks?color=011) 7GBP
 - [ ] [UO Grey Grunge Stripe Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-grey-grunge-stripe-crew-socks?color=004) 7GBP
@@ -224,8 +224,6 @@ kanban-plugin: board
 
 - [ ] During this term I want to save 2,000GBP of my 3,100GBP.
 - [ ] There isn't much to do in the third term so I would just put the 2,000GBP away in my savings, spend as I need to from the leftover 1,100GBP during the term and afterwards put away whatever is left.
-- [ ] [Chuwi MiniBook X U300](https://eu.chuwi.com/products/minibook-x-u300) 392GBP~ (converted from 469EUR)
-- [ ] [MoKo 11in Tablet Bag](https://amzn.eu/d/01CevlMk) 19.99GBP
 
 
 ***
