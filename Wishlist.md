@@ -192,10 +192,11 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,420GBP
+## Term #2<br>TOTAL 1,439.99GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
+	[UGREEN 45W charger](https://amzn.eu/d/0d290sKX) 19.99GBP
 - [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
 	[Holy Pandas, 55gf-90pcs](https://www.aliexpress.com/item/1005012085076766.html?) 14.29GBP
@@ -213,8 +214,8 @@ kanban-plugin: board
 - [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
 - [ ] [Super Mario Spiny Shell Large Soft Toy](https://store.nintendo.com/en-gb/spiny-shell-large-soft-toy-super-mario-000000000010020183) 33.99GBP
 - [ ] [The Legend of Zelda Heart Container Large Soft Toy](https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195) 33.99GBP
-- [ ] ## This leaves me with 1,580/3,000GBP.
-- [ ] I will then need to split 1,685.97GBP across the three months of Term #2; about 526GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,560.01/3,000GBP.
+- [ ] I will then need to split 1,560.01GBP across the three months of Term #2; about 520GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
