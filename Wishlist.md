@@ -196,7 +196,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,519.96GBP
+## Term #2<br>TOTAL 1,540.95GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -223,8 +223,9 @@ kanban-plugin: board
 - [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
 - [ ] [Super Mario Spiny Shell Large Soft Toy](https://store.nintendo.com/en-gb/spiny-shell-large-soft-toy-super-mario-000000000010020183) 33.99GBP
 - [ ] [The Legend of Zelda Heart Container Large Soft Toy](https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195) 33.99GBP
-- [ ] ## This leaves me with 1,480.04/3,000GBP.
-- [ ] I will then need to split 1,480.04GBP across the three months of Term #2; about 493GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [Voova 15.6in Laptop bag](https://amzn.eu/d/0eXQfLCT) 20.99GBP
+- [ ] ## This leaves me with 1,459.05/3,000GBP.
+- [ ] I will then need to split 1,459.05GBP across the three months of Term #2; about 486GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
