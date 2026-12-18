@@ -213,6 +213,7 @@ kanban-plugin: board
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Purple + carrying case](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 197GBP~ (converted from 254USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
 - [ ] TrimUI Brick Hammer from Habib 65GBP
+	\*I should try to sell my Miyoo Mini Plus with my 128GB microSD to CeX
 - [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
 - [ ] [Super Mario Spiny Shell Large Soft Toy](https://store.nintendo.com/en-gb/spiny-shell-large-soft-toy-super-mario-000000000010020183) 33.99GBP
 - [ ] [The Legend of Zelda Heart Container Large Soft Toy](https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195) 33.99GBP
