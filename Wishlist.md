@@ -1,5 +1,7 @@
 ---
+
 kanban-plugin: board
+
 ---
 
 ## General Wishlist
@@ -206,8 +208,8 @@ kanban-plugin: board
 	[Krytox GPL 205G0 Lube](https://www.mechmods.co.uk/products/krytox-gpl-205g0?variant=39916447695042) 7.50GBP
 	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
 	TOTAL 148.86GBP
-	^ I want to use the bottom row, navigation keys and arrow-keys from the Womier set alongside the rest of my Shadow Pink keycaps from KBDFans on the Keychron K8 Pro
-	I have to lube the Holy Pandas, following [this tutorial](https://www.youtube.com/watch?v=88tnUYbxaIs) and using my brushes and tweezer with the switch opener and lube
+	^ I want to use a mix of the Womier keycaps with my KBDFans keycaps on the Keychron K8 Max
+	I have to lube the Holy Pandas, following [this tutorial](https://www.youtube.com/watch?v=88tnUYbxaIs)
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 129.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
