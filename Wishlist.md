@@ -209,7 +209,7 @@ kanban-plugin: board
 	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
 	TOTAL 148.86GBP
 	^ I want to use the bottom row, navigation keys and arrow-keys from the Womier set alongside the rest of my Shadow Pink keycaps from KBDFans on the Keychron K8 Pro
-	I have to lube the Holy Pandas, following [this tutorial](https://www.youtube.com/watch?v=88tnUYbxaIs)
+	I have to lube the Holy Pandas, following [this tutorial](https://www.youtube.com/watch?v=88tnUYbxaIs) and using my brushes and tweezer with the switch opener and lube
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 129.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
