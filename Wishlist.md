@@ -23,6 +23,8 @@ kanban-plugin: board
 	> - [Devil May Cry HD collection](https://www.loaded.com/devil-may-cry-hd-collection-pc-steam-eu) 5.79GBP
 	> - [STEINS;GATE](https://www.g2a.com/steinsgate-pc-steam-gift-europe-i10000027670007) 13.57GBP
 	> - [CLANNAD](https://store.steampowered.com/app/324160/CLANNAD/) 37.99GBP
+	> - [AIR](https://store.steampowered.com/app/2983250/AIR/) 24.99GBP
+	> - [Kanon](https://store.steampowered.com/app/2850310/Kanon/) 24.99GBP
 	> - [Sakura no Uta](https://store.steampowered.com/app/4818880/Sakura_no_Uta_To_Dance_Over_the_Cherry_Blossoms/) (Releases Dec 17)
 	> - [planeterian HD](https://store.steampowered.com/app/623080/planetarian_HD/) 6.99GBP
 	> - [Windblown](https://store.steampowered.com/app/1911610/Windblown/) 21.99GBP
@@ -36,6 +38,7 @@ kanban-plugin: board
 	> - [Mina the Hollower](https://store.steampowered.com/app/1875580/Mina_the_Hollower?snr=1_25_4__318) 17.75GBP
 	> - [Spyro Reignited Trilogy](https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy?snr=1_25_4__318) 34.99GBP
 	> - [Slay the Spire](https://www.loaded.com/slay-the-spire-steam-pc) 5.19GBP
+	> - [Routine](https://www.loaded.com/routine-pc-steam) 8.49GBP
 	> - [Bioshock Remastered](https://www.loaded.com/bioshock-remastered-pc-steam) 2.79GBP
 	> - [Sundown](https://store.steampowered.com/app/4316620/SUNDOWN?snr=1_25_4__318) (Info TBA)
 - [ ] >[!Islamic Books]-
@@ -193,17 +196,20 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,504.99GBP
+## Term #2<br>TOTAL 1,519.96GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 	[UGREEN 45W charger](https://amzn.eu/d/0d290sKX) 19.99GBP
 - [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
-	[Holy Pandas, 55gf-90pcs](https://www.aliexpress.com/item/1005012085076766.html?) 14.29GBP
+	[Holy Pandas, 55gf-110pcs](https://www.aliexpress.com/item/1005012085076766.html?) 17.26GBP
+	[MX-switch opener](https://www.mechmods.co.uk/products/mx-style-switch-opener-1?_pos=1&_sid=d379888a9&_ss=r) 4.50GBP
+	[Krytox GPL 205G0 Lube](https://www.mechmods.co.uk/products/krytox-gpl-205g0?variant=39916447695042) 7.50GBP
 	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
-	TOTAL 133.89GBP
+	TOTAL 148.86GBP
 	^ I want to use the bottom row, navigation keys and arrow-keys from the Womier set alongside the rest of my Shadow Pink keycaps from KBDFans on the Keychron K8 Pro
+	I have to lube the Holy Pandas, following [this tutorial](https://www.youtube.com/watch?v=88tnUYbxaIs)
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 129.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
@@ -217,8 +223,8 @@ kanban-plugin: board
 - [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
 - [ ] [Super Mario Spiny Shell Large Soft Toy](https://store.nintendo.com/en-gb/spiny-shell-large-soft-toy-super-mario-000000000010020183) 33.99GBP
 - [ ] [The Legend of Zelda Heart Container Large Soft Toy](https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195) 33.99GBP
-- [ ] ## This leaves me with 1,495.01/3,000GBP.
-- [ ] I will then need to split 1,495.01GBP across the three months of Term #2; about 498GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,480.04/3,000GBP.
+- [ ] I will then need to split 1,480.04GBP across the three months of Term #2; about 493GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
