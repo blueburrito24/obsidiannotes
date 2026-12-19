@@ -17,10 +17,13 @@ kanban-plugin: board
 	> - [FINAL FANTASY VII REMAKE INTERGRADE](https://www.loaded.com/final-fantasy-vii-remake-intergrade-pc-steam-eu) 9.79GBP
 	> - [007 First Light](https://www.loaded.com/007-first-light-pc-steam) 28.99GBP
 	> - [Far Cry 3](https://store.steampowered.com/app/220240/Far_Cry_3/) 16.99GBP
-	> - [Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/) 49.99GBP (wait for sale)
+	> - [Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/) 49.99GBP
 	> - [Resident Evil 2](https://www.loaded.com/resident-evil-2-biohazard-re-pc-steam-emea) 4.99GBP
+	> - [Elden Ring](https://www.loaded.com/elden-ring-pc-steam) 24.99GBP
 	> - [Dead Space](https://www.eneba.com/gb/steam-dead-space-steam-steam-key-global) 9GBP~
+	> - [BALL X PIT](https://store.steampowered.com/app/2062430/BALL_x_PIT/) 12.99GBP
 	> - [Devil May Cry HD collection](https://www.loaded.com/devil-may-cry-hd-collection-pc-steam-eu) 5.79GBP
+	> - [Tomb Raider I-III Remastered](https://store.steampowered.com/app/2478970/Tomb_Raider_IIII_Remastered_Starring_Lara_Croft/) 24.99GBP
 	> - [STEINS;GATE](https://www.g2a.com/steinsgate-pc-steam-gift-europe-i10000027670007) 13.57GBP
 	> - [CLANNAD](https://store.steampowered.com/app/324160/CLANNAD/) 37.99GBP
 	> - [AIR](https://store.steampowered.com/app/2983250/AIR/) 24.99GBP
@@ -41,6 +44,7 @@ kanban-plugin: board
 	> - [Routine](https://www.loaded.com/routine-pc-steam) 8.49GBP
 	> - [Bioshock Remastered](https://www.loaded.com/bioshock-remastered-pc-steam) 2.79GBP
 	> - [Sundown](https://store.steampowered.com/app/4316620/SUNDOWN?snr=1_25_4__318) (Info TBA)
+	> - [Tomb Raider: Legacy of Atlantis](https://store.steampowered.com/app/3558670/Tomb_Raider_Legacy_of_Atlantis/) 49.99GBP
 - [ ] >[!Islamic Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
