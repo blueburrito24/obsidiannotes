@@ -16,7 +16,6 @@ kanban-plugin: board
 	> - [CONTROL Ultimate Edition](https://www.loaded.com/control-ultimate-edition-pc-steam) 5.99GBP
 	> - [FINAL FANTASY VII REMAKE INTERGRADE](https://www.loaded.com/final-fantasy-vii-remake-intergrade-pc-steam-eu) 9.79GBP
 	> - [007 First Light](https://www.loaded.com/007-first-light-pc-steam) 28.99GBP
-	> - [Far Cry 3](https://store.steampowered.com/app/220240/Far_Cry_3/) 16.99GBP
 	> - [Cyberpunk 2077](https://store.steampowered.com/app/1091500/Cyberpunk_2077/) 49.99GBP
 	> - [Resident Evil 2](https://www.loaded.com/resident-evil-2-biohazard-re-pc-steam-emea) 4.99GBP
 	> - [Elden Ring](https://www.loaded.com/elden-ring-pc-steam) 24.99GBP
@@ -26,24 +25,15 @@ kanban-plugin: board
 	> - [Tomb Raider I-III Remastered](https://store.steampowered.com/app/2478970/Tomb_Raider_IIII_Remastered_Starring_Lara_Croft/) 24.99GBP
 	> - [STEINS;GATE](https://www.g2a.com/steinsgate-pc-steam-gift-europe-i10000027670007) 13.57GBP
 	> - [CLANNAD](https://store.steampowered.com/app/324160/CLANNAD/) 37.99GBP
-	> - [AIR](https://store.steampowered.com/app/2983250/AIR/) 24.99GBP
-	> - [Kanon](https://store.steampowered.com/app/2850310/Kanon/) 24.99GBP
-	> - [Sakura no Uta](https://store.steampowered.com/app/4818880/Sakura_no_Uta_To_Dance_Over_the_Cherry_Blossoms/) (Releases Dec 17)
-	> - [planeterian HD](https://store.steampowered.com/app/623080/planetarian_HD/) 6.99GBP
 	> - [Windblown](https://store.steampowered.com/app/1911610/Windblown/) 21.99GBP
-	> - [Witcher 3](https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered?snr=1_25_4__318) 39.99GBP (wait for sale)
+	> - [Witcher 3](https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered?snr=1_25_4__318) 39.99GBP
 	> - [Marvel's Iron Man](https://store.steampowered.com/app/2494670/Marvels_Iron_Man?snr=1_25_4__318) (Releases 2027)
 	> - [Phantom Blade Zero](https://store.steampowered.com/app/4115450/Phantom_Blade_Zero?snr=1_25_4__318) 49.99GBP
-	> - [CLUTCH](https://store.steampowered.com/app/3061930/CLUTCH?snr=1_25_4__318) 49.99GBP
-	> - [EXODUS](https://store.steampowered.com/app/3230960/EXODUS?snr=1_25_4__318) 59.99GBP
 	> - [Kingdom Hearts HD 1.5+2.5 REMIX](https://www.loaded.com/kingdom-hearts-hd-1-5-2-5-remix-pc-ww-steam) 14.09GBP
-	> - [STAR WARS Jedi: Fallen Order](https://store.steampowered.com/app/1172380/STAR_WARS_Jedi_Fallen_Order?snr=1_25_4__318) 34.99GBP
 	> - [Mina the Hollower](https://store.steampowered.com/app/1875580/Mina_the_Hollower?snr=1_25_4__318) 17.75GBP
-	> - [Spyro Reignited Trilogy](https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy?snr=1_25_4__318) 34.99GBP
 	> - [Slay the Spire](https://www.loaded.com/slay-the-spire-steam-pc) 5.19GBP
 	> - [Routine](https://www.loaded.com/routine-pc-steam) 8.49GBP
 	> - [Bioshock Remastered](https://www.loaded.com/bioshock-remastered-pc-steam) 2.79GBP
-	> - [Sundown](https://store.steampowered.com/app/4316620/SUNDOWN?snr=1_25_4__318) (Info TBA)
 	> - [Tomb Raider: Legacy of Atlantis](https://store.steampowered.com/app/3558670/Tomb_Raider_Legacy_of_Atlantis/) 49.99GBP
 - [ ] >[!Islamic Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
