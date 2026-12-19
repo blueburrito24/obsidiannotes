@@ -200,12 +200,11 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,540.95GBP
+## Term #2<br>TOTAL 1,333.95GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 	[UGREEN 45W charger](https://amzn.eu/d/0d290sKX) 19.99GBP
-- [ ] [TCL 43" 4K HDR TV](https://amzn.eu/d/0ffa8Uwr) 207GBP
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
 	[Holy Pandas, 55gf-110pcs](https://www.aliexpress.com/item/1005012085076766.html?) 17.26GBP
 	[MX-switch opener](https://www.mechmods.co.uk/products/mx-style-switch-opener-1?_pos=1&_sid=d379888a9&_ss=r) 4.50GBP
@@ -228,8 +227,8 @@ kanban-plugin: board
 - [ ] [Super Mario Spiny Shell Large Soft Toy](https://store.nintendo.com/en-gb/spiny-shell-large-soft-toy-super-mario-000000000010020183) 33.99GBP
 - [ ] [The Legend of Zelda Heart Container Large Soft Toy](https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195) 33.99GBP
 - [ ] [Voova 15.6in Laptop bag](https://amzn.eu/d/0eXQfLCT) 20.99GBP
-- [ ] ## This leaves me with 1,459.05/3,000GBP.
-- [ ] I will then need to split 1,459.05GBP across the three months of Term #2; about 486GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,666.05/3,000GBP.
+- [ ] I will then need to split 1,666.05GBP across the three months of Term #2; about 555GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
