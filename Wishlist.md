@@ -9,6 +9,8 @@ kanban-plugin: board
 - [ ] [the gym group, one stop, off-peak hours](https://www.thegymgroup.com/find-a-gym/birmingham-gyms/birmingham-perry-barr/) 26.99GBP/month
 	^ 101.96GBP per term
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
+- [ ] [Sony Dualsense Techno Red](https://www.ebay.co.uk/itm/327516223772) 48GBP
+	[Gulikit TMR Joystick Kit for Dualsense](https://amzn.eu/d/0iUs3sYm) 15.99GBP
 - [ ] >[!Games]-
 	> - [The Typing of the Dead: Overkill Collection](https://www.loaded.com/the-typing-of-the-dead-overkill-collection-pc-steam) 4.19GBP
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
@@ -222,6 +224,9 @@ kanban-plugin: board
 
 - [ ] During this term I want to save 2,000GBP of my 3,100GBP.
 - [ ] There isn't much to do in the third term so I would just put the 2,000GBP away in my savings, spend as I need to from the leftover 1,100GBP during the term and afterwards put away whatever is left.
+- [ ] [Lenovo Legion Go 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPLENLEGGO1TBBB) 450GBP
+	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
+	[JSAUX Switch 2 Dock and 65W Charger](https://jsaux.com/products/7-in-1-multifunctional-docking-station-for-switch-2?variant=49121459077340) 46.97GBP (converted from 59.99USD)
 
 
 ***
