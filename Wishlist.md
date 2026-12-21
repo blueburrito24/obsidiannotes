@@ -227,6 +227,7 @@ kanban-plugin: board
 - [ ] [Lenovo Legion Go 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPLENLEGGO1TBBB) 450GBP
 	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
 	[JSAUX Switch 2 Dock and 65W Charger](https://jsaux.com/products/7-in-1-multifunctional-docking-station-for-switch-2?variant=49121459077340) 46.97GBP (converted from 59.99USD)
+- [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 
 
 ***
