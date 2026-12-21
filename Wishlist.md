@@ -227,7 +227,9 @@ kanban-plugin: board
 	[JSAUX Switch 2 Dock and 65W Charger](https://jsaux.com/products/7-in-1-multifunctional-docking-station-for-switch-2?variant=49121459077340) 46.97GBP (converted from 59.99USD)
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 - [ ] [Sony Dualsense Techno Red](https://www.ebay.co.uk/itm/327516223772) 48GBP
+	[Dualsense Flare Orange](https://www.playstation.com/en-gb/accessories/dualsense-wireless-controller/buy-now/product/flare-orange/) 74.99GBP
 	[Gulikit TMR Joystick Kit for Dualsense](https://amzn.eu/d/0iUs3sYm) 15.99GBP
+	[PowerA Dualsense charging station](https://amzn.eu/d/01nBIBY9) 19.99GBP
 
 
 ***
