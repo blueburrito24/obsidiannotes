@@ -48,22 +48,6 @@ kanban-plugin: board
 	> - [An-Nasihah Islamic Curriculum Books](https://an-nasihah.com/products/) 6-13GBP per book
 
 
-## Clothes
-
-- [ ] [Archivis Red & Burgundy Stripe Zip-through Hoodie](https://www.urbanoutfitters.com/en-gb/shop/archivis-red-burgundy-stripe-zip-through-hoodie?color=060&type=REGULAR&size=XL&quantity=1) 62GBP
-- [ ] [Archivis Grunge Stripe Long Sleeve Henley Tee](https://www.urbanoutfitters.com/en-gb/shop/archivis-grunge-stripe-long-sleeve-henley-tee?color=050&searchparams=q=archivis&type=REGULAR&quantity=1&size=XL) 38GBP
-- [ ] [Blue Samurai Tee](https://morphwears.com/products/the-blue-samurai?variant=60673271234905) 24.99GBP
-- [ ] [Red Samurai Tee](https://morphwears.com/products/the-red-samurai) 24.99GBP
-- [ ] [Flannel trousers](https://www2.hm.com/en_gb/productpage.1304098009.html) 22.99GBP
-- [ ] [Straight Leg Camo Joggers](https://www.boohooman.com/product/boohooman-straight-leg-camo-joggers_cmm28514?colour=camo) 28GBP
-- [ ] [iets frans Harri Black & Red Panel Joggers](https://www.urbanoutfitters.com/en-gb/shop/iets-frans-harri-black-red-panel-joggers?color=001&type=REGULAR&size=L&quantity=1) 52GBP
-- [ ] [UO Blue Stripe Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-blue-stripe-crew-socks?color=040) 7GBP
-- [ ] [UO Hokusai Great Wave Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-hokusai-great-wave-crew-socks?color=011) 7GBP
-- [ ] [UO Grey Grunge Stripe Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/uo-grey-grunge-stripe-crew-socks?color=004) 7GBP
-- [ ] [iets frans... Ice Pink Crew Socks](https://www.urbanoutfitters.com/en-gb/shop/iets-frans-ice-pink-crew-socks2?color=066) 7GBP
-- [ ] [Nike Low-Top Royal/White Trainers](https://www.sportsdirect.com/nike-mens-low-top-trainers-111291#colcode=11129101) 55GBP
-
-
 ## Recipes
 
 - [ ] 10.52GBP for tacos
@@ -245,6 +229,6 @@ kanban-plugin: board
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,true,true,false,false,false,false],"lane-width":500}
+{"kanban-plugin":"board","list-collapse":[false,true,true,false,false,false,false],"lane-width":500}
 ```
 %%
