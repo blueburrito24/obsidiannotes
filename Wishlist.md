@@ -225,7 +225,7 @@ kanban-plugin: board
 - [ ] [Lenovo Legion Go 2TB](https://uk.webuy.com/product-detail/?id=SHGPLENLEGGO2TBBB) 540GBP
 	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
 	[JSAUX Switch 2 Dock and 65W Charger](https://jsaux.com/products/7-in-1-multifunctional-docking-station-for-switch-2?variant=49121459077340) 46.97GBP (converted from 59.99USD)
-- [ ] [8BitDo Ultimate 3C+ Wireless](https://amzn.eu/d/0fGV1889) 34.99GBP
+- [ ] [8BitDo Ultimate 2 Wireless Black](https://amzn.eu/d/0aEHxPcF) 54.21GBP
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 
 
