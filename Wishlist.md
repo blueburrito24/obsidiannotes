@@ -190,19 +190,16 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,265.97GBP
+## Term #2<br>TOTAL 1,227.81GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 	[UGREEN 45W charger](https://amzn.eu/d/0d290sKX) 19.99GBP
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
-	[Holy Pandas, 55gf-110pcs](https://www.aliexpress.com/item/1005012085076766.html?) 17.26GBP
-	[MX-switch opener](https://www.mechmods.co.uk/products/mx-style-switch-opener-1?_pos=1&_sid=d379888a9&_ss=r) 4.50GBP
-	[Krytox GPL 205G0 Lube](https://www.mechmods.co.uk/products/krytox-gpl-205g0?variant=39916447695042) 7.50GBP
+	[Arctic Fox switches 100pcs](https://www.aliexpress.com/item/1005010149555052.html) 29.09GBP
 	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
-	TOTAL 148.86GBP
+	TOTAL 148.69GBP
 	^ I want to use a mix of the Womier keycaps with my KBDFans keycaps on the Keychron K8 Max
-	I have to lube the Holy Pandas, following [this tutorial](https://www.youtube.com/watch?v=88tnUYbxaIs)
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 129.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
@@ -212,10 +209,9 @@ kanban-plugin: board
 - [ ] [Retroid Pocket 6 8G_STICK_TOP Purple + carrying case](https://www.goretroid.com/en-gb/collections/retro-game-system/products/retroid-pocket-6-handheld?variant=48076837781728) 197GBP~ (converted from 254USD)
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
 - [ ] TrimUI Brick Hammer from Habib 65GBP
-- [ ] [Metroid Arm Cannon Cushion](https://store.nintendo.com/en-gb/metroid-arm-cannon-cushion-000000000010017458) 37.99GBP
 - [ ] [Voova 15.6in Laptop bag](https://amzn.eu/d/0eXQfLCT) 20.99GBP
-- [ ] ## This leaves me with 1,734.03/3,000GBP.
-- [ ] I will then need to split 1,734.03GBP across the three months of Term #2; about 578GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,772.19/3,000GBP.
+- [ ] I will then need to split 1,772.19GBP across the three months of Term #2; about 590GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
