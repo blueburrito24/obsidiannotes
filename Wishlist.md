@@ -194,6 +194,7 @@ kanban-plugin: board
 - [ ] [Voova 15.6in Laptop bag](https://amzn.eu/d/0eXQfLCT) 20.99GBP
 - [ ] [Lenovo Legion Go 2TB](https://uk.webuy.com/product-detail/?id=SHGPLENLEGGO2TBBB) 540
 	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
+	^ I would dual boot Windows 11 and CachyOS with ES-DE
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
