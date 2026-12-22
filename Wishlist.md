@@ -225,11 +225,8 @@ kanban-plugin: board
 - [ ] [Lenovo Legion Go 2TB](https://uk.webuy.com/product-detail/?id=SHGPLENLEGGO2TBBB) 540GBP
 	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
 	[JSAUX Switch 2 Dock and 65W Charger](https://jsaux.com/products/7-in-1-multifunctional-docking-station-for-switch-2?variant=49121459077340) 46.97GBP (converted from 59.99USD)
+- [ ] [8BitDo Ultimate 3C+ Wireless](https://amzn.eu/d/0fGV1889) 34.99GBP
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
-- [ ] [Sony Dualsense Techno Red](https://www.ebay.co.uk/itm/327516223772) 48GBP
-	[Dualsense Flare Orange](https://www.playstation.com/en-gb/accessories/dualsense-wireless-controller/buy-now/product/flare-orange/) 74.99GBP
-	[Gulikit TMR Joystick Kit for Dualsense](https://amzn.eu/d/0iUs3sYm) 15.99GBP
-	[PowerA Dualsense charging station](https://amzn.eu/d/01nBIBY9) 19.99GBP
 
 
 ***
