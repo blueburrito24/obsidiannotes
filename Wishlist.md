@@ -190,7 +190,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,649.23GBP
+## Term #2<br>TOTAL 1,791.94GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -214,8 +214,10 @@ kanban-plugin: board
 	
 	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
-- [ ] ## This leaves me with 1,350.77/3,000GBP.
-- [ ] I will then need to split 1,350.77GBP across the three months of Term #2; about 450GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
+- [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
+- [ ] ## This leaves me with 1208.06/3,000GBP.
+- [ ] I will then need to split 1208.06GBP across the three months of Term #2; about 402GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
