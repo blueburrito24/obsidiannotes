@@ -190,7 +190,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,227.81GBP
+## Term #2<br>TOTAL 1,649.23GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -210,19 +210,18 @@ kanban-plugin: board
 	^ I want to use ES-DE with the XMB Menu for ES-DE theme. I will play PC games via GameNative, Switch 1 games via PeanutNative, Switch 2 games and high-end PC games via Moonlight/Tailscale streaming.
 - [ ] TrimUI Brick Hammer from Habib 65GBP
 - [ ] [Voova 15.6in Laptop bag](https://amzn.eu/d/0eXQfLCT) 20.99GBP
-- [ ] ## This leaves me with 1,772.19/3,000GBP.
-- [ ] I will then need to split 1,772.19GBP across the three months of Term #2; about 590GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [Lenovo Legion Go 512GB](https://www.facebook.com/marketplace/item/2458824844645885/) 315GBP
+	
+	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
+- [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
+- [ ] ## This leaves me with 1,350.77/3,000GBP.
+- [ ] I will then need to split 1,350.77GBP across the three months of Term #2; about 450GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
 
 - [ ] During this term I want to save 2,000GBP of my 3,100GBP.
 - [ ] There isn't much to do in the third term so I would just put the 2,000GBP away in my savings, spend as I need to from the leftover 1,100GBP during the term and afterwards put away whatever is left.
-- [ ] [Lenovo Legion Go 2TB](https://uk.webuy.com/product-detail/?id=SHGPLENLEGGO2TBBB) 540GBP
-	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
-	[JSAUX Switch 2 Dock and 65W Charger](https://jsaux.com/products/7-in-1-multifunctional-docking-station-for-switch-2?variant=49121459077340) 46.97GBP (converted from 59.99USD)
-- [ ] [8BitDo Ultimate 2 Wireless Black](https://amzn.eu/d/0aEHxPcF) 54.21GBP
-- [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 
 
 ***
