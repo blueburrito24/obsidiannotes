@@ -197,7 +197,7 @@ kanban-plugin: board
 	[Lenovo Legion Go Controller Companion](https://amzn.eu/d/0eUthmZg) 14.44GBP
 	[iFixit Precision Bit Set](https://amzn.eu/d/01MvHsfn) 18.99GBP
 	[iFixit prying tool set](https://amzn.eu/d/0dBEuyn6) 8.99GBP
-	^ I would dual boot Windows 11 and CachyOS with ES-DE
+	^ I would dual boot Windows 11 and Anatase with ES-DE
 	need to follow [this tutorial](https://www.youtube.com/watch?v=p6uWSM6O5aU) for replacing the battery
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
