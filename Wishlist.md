@@ -174,11 +174,13 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,732.31GBP
+## Term #2<br>TOTAL 1,757.29GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 	[UGREEN 45W charger](https://amzn.eu/d/0d290sKX) 19.99GBP
+- [ ] [UGREEN USB C to Aux adapter](https://amzn.eu/d/04r2nenC) 9.99GBP
+- [ ] [Moondrop Quarks Earphone](https://amzn.eu/d/0i66q4jE) 14.99GBP
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
 	[Arctic Fox switches 100pcs](https://www.aliexpress.com/item/1005010149555052.html) 29.09GBP
 	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
@@ -202,8 +204,8 @@ kanban-plugin: board
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
-- [ ] ## This leaves me with 1,267.69/3,000GBP.
-- [ ] I will then need to split 1,267.69GBP across the three months of Term #2; about 422GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,242.71/3,000GBP.
+- [ ] I will then need to split 1,242.71GBP across the three months of Term #2; about 414GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
