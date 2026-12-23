@@ -174,11 +174,11 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,788.28GBP
+## Term #2<br>TOTAL 1,801.26GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
-	[UGREEN 45W charger](https://amzn.eu/d/0d290sKX) 19.99GBP
+	[UGREEN Nexode 100W charger](https://amzn.eu/d/01rNoVjB) 32.97GBP
 - [ ] [UGREEN USB C to Aux adapter](https://amzn.eu/d/04r2nenC) 9.99GBP
 - [ ] [Moondrop Quarks Earphone](https://amzn.eu/d/0i66q4jE) 14.99GBP
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
@@ -201,12 +201,12 @@ kanban-plugin: board
 	[iFixit Precision Bit Set](https://amzn.eu/d/01MvHsfn) 18.99GBP
 	[iFixit prying tool set](https://amzn.eu/d/0dBEuyn6) 8.99GBP
 	^ I would dual boot Windows 11 and Anatase with ES-DE
-	need to follow [this tutorial](https://www.youtube.com/watch?v=p6uWSM6O5aU) for replacing the battery
+	need to follow [this tutorial](https://www.youtube.com/watch?v=AnXVU2PitbY) for replacing the battery
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
-- [ ] ## This leaves me with 1,221.70/3,000GBP.
-- [ ] I will then need to split 1,221.70GBP across the three months of Term #2; about 407GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,208.72/3,000GBP.
+- [ ] I will then need to split 1,208.72GBP across the three months of Term #2; about 402GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
