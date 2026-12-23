@@ -202,7 +202,6 @@ kanban-plugin: board
 	[iFixit prying tool set](https://amzn.eu/d/0dBEuyn6) 8.99GBP
 	^ I would dual boot Windows 11 and Anatase with ES-DE
 	need to follow [this tutorial](https://www.youtube.com/watch?v=AnXVU2PitbY) for replacing the battery
-- [ ] I will use my 100W charger for my Legion Go dock and phone at home
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
