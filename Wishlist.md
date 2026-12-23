@@ -174,7 +174,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,704.33GBP
+## Term #2<br>TOTAL 1,732.31GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -195,13 +195,15 @@ kanban-plugin: board
 	[Lenovo Legion Go 81Wh battery replacement](https://www.ebay.co.uk/itm/388485616488) 51.94GBP
 	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 96.43GBP
 	[Lenovo Legion Go Controller Companion](https://amzn.eu/d/0eUthmZg) 14.44GBP
+	[iFixit Precision Bit Set](https://amzn.eu/d/01MvHsfn) 18.99GBP
+	[iFixit prying tool set](https://amzn.eu/d/0dBEuyn6) 8.99GBP
 	^ I would dual boot Windows 11 and CachyOS with ES-DE
 	need to follow [this tutorial](https://www.youtube.com/watch?v=p6uWSM6O5aU) for replacing the battery
 - [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
-- [ ] ## This leaves me with 1,295.67/3,000GBP.
-- [ ] I will then need to split 1,295.67GBP across the three months of Term #2; about 431GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,267.69/3,000GBP.
+- [ ] I will then need to split 1,267.69GBP across the three months of Term #2; about 422GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
