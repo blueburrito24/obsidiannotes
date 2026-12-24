@@ -174,7 +174,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,877.32GBP
+## Term #2<br>TOTAL 1,826.97GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -193,23 +193,13 @@ kanban-plugin: board
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 - [ ] TrimUI Brick Hammer from Habib 65GBP
-- [ ] [Lenovo Legion Go 2TB](https://www.ebay.co.uk/itm/960333622622) 405GBP
-	[Lenovo Legion Go 81Wh battery replacement](https://www.aliexpress.com/item/1005009726351884.html) 40.78GBP
-	[Keyboard case for Lenovo Legion Go](https://www.etsy.com/uk/listing/4317027431/keyboard-case-for-lenovo-legion-go) 61.93GBP
-	[Keyboard](https://amzn.eu/d/0j04PuzL) 35.69GBP
-	[Lenovo Legion Go Controller Companion](https://amzn.eu/d/0eUthmZg) 14.44GBP
+- [ ] [ASUS ROG Ally X, 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPARC72LANH007W1BB) 550GBP
 	[JSAUX 7-in-1 Docking Station](https://amzn.eu/d/0fVKpCIp) 29.99GBP
 	[8BitDo Ultimate 3C+ Wireless](https://amzn.eu/d/0hKsLB8j) 34.99GBP
-	[Double-sided electrical tape](https://amzn.eu/d/02e5oSka) 4.99GBP
-	[iFixit Precision Bit Set](https://amzn.eu/d/01MvHsfn) 18.99GBP
-	[iFixit prying tool set](https://amzn.eu/d/0dBEuyn6) 8.99GBP
-	^ I would dual boot Windows 11 and Anatase with ES-DE
-	need to follow [this tutorial](https://www.youtube.com/watch?v=AnXVU2PitbY) for replacing the battery
-- [ ] [TiMOVO 11" Tablet Bag](https://amzn.eu/d/0ajRgVJT) 9.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
-- [ ] ## This leaves me with 1,122.68/3,000GBP.
-- [ ] I will then need to split 1,122.68GBP across the three months of Term #2; about 374GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,173.03/3,000GBP.
+- [ ] I will then need to split 1,173.03GBP across the three months of Term #2; about 391GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
