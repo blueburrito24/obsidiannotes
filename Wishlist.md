@@ -9,6 +9,7 @@ kanban-plugin: board
 - [ ] [the gym group, one stop, off-peak hours](https://www.thegymgroup.com/find-a-gym/birmingham-gyms/birmingham-perry-barr/) 26.99GBP/month
 	^ 101.96GBP per term
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
+- [ ] [Amazon Basics Phone Tripod](https://amzn.eu/d/0gajal07) 8.30GBP
 - [ ] >[!Games]-
 	> - [The Typing of the Dead: Overkill Collection](https://www.loaded.com/the-typing-of-the-dead-overkill-collection-pc-steam) 4.19GBP
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
