@@ -196,6 +196,8 @@ kanban-plugin: board
 - [ ] [ASUS ROG Ally X, 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPARC72LANH007W1BB) 550GBP
 	[JSAUX 7-in-1 Docking Station](https://amzn.eu/d/0fVKpCIp) 29.99GBP
 	[8BitDo Ultimate 3C+ Wireless](https://amzn.eu/d/0hKsLB8j) 34.99GBP
+	
+	^ I will use [Anatase Linux](https://anatase.org/) on this handheld
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 64.06GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
 - [ ] ## This leaves me with 1,173.03/3,000GBP.
