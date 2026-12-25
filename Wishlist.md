@@ -199,7 +199,7 @@ kanban-plugin: board
 	
 	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with ES-DE, using the XMB theme
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
-- [ ] [8BitDo Ultimate 3C+ Wireless](https://amzn.eu/d/0hKsLB8j) 34.99GBP
+- [ ] [8BitDo Ultimate 3C+ Wireless Black](https://amzn.eu/d/0hKsLB8j) 34.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 74.73GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
 - [ ] ## This leaves me with 1,172.35/3,000GBP.
