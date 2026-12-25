@@ -185,20 +185,20 @@ kanban-plugin: board
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
 	[Durock Ice King Switches 100pcs](https://www.aliexpress.com/item/1005006528632637.html?) 50.59GBP
 	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
-	TOTAL 169.74GBP
+	TOTAL 170.19GBP
 	^ I want to use a mix of the Womier keycaps with my KBDFans keycaps on the Keychron K8 Max
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 129.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
-- [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 - [ ] TrimUI Brick Hammer from Habib 65GBP
 - [ ] [ASUS ROG Ally X, 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPARC72LANH007W1BB) 550GBP
 	[JSAUX 7-in-1 Docking Station](https://amzn.eu/d/0fVKpCIp) 29.99GBP
-	[8BitDo Ultimate 3C+ Wireless](https://amzn.eu/d/0hKsLB8j) 34.99GBP
 	
 	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with ES-DE, using the XMB theme
+- [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
+- [ ] [8BitDo Ultimate 3C+ Wireless](https://amzn.eu/d/0hKsLB8j) 34.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 74.73GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
 - [ ] ## This leaves me with 1,172.35/3,000GBP.
