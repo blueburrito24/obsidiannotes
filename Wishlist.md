@@ -194,6 +194,20 @@ kanban-plugin: board
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] TrimUI Brick Hammer from Habib 65GBP
+- [ ] >[!Portmaster games I want to play]-
+	>[Balatro](https://portmaster.games/port/?name=balatro)
+	> [Apotris](https://portmaster.games/port/?name=apotris)
+	> [Ship of Harkinian](https://portmaster.games/port/?name=soh)
+	> [2Ship2Harkinian](https://portmaster.games/port/?name=soh2)
+	> [Sonic Mania](https://portmaster.games/port/?name=sonic.mania)
+	> [Sonic Robo Blast 2](https://portmaster.games/port/?name=srb2)
+	> [Shovel Knight Treasure Trove](https://portmaster.games/port/?name=shovel.knight)
+	> [Ghostship (Super Mario 64)](https://portmaster.games/port/?name=ghostship)
+	> [AM2R](https://portmaster.games/port/?name=am2r)
+	> [Sonic CD](https://portmaster.games/port/?name=sonic.cd)
+	> [Cave Story](https://portmaster.games/port/?name=cave.story)
+	> [Streets of Rage Remake](https://portmaster.games/port/?name=sorr)
+	> [2048](https://portmaster.games/port/?name=2048)
 - [ ] [ASUS ROG Ally X, 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPARC72LANH007W1BB) 550GBP
 	[JSAUX 7-in-1 Docking Station](https://amzn.eu/d/0fVKpCIp) 29.99GBP
 	
