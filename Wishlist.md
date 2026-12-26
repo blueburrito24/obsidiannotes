@@ -177,17 +177,18 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,792.66GBP
+## Term #2<br>TOTAL 1,820.05GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
 	[UGREEN Nexode 100W charger](https://amzn.eu/d/01rNoVjB) 32.97GBP
 - [ ] [Moondrop Quarks Earphone](https://amzn.eu/d/0i66q4jE) 14.99GBP
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
-	[Durock Ice King Switches 100pcs](https://www.aliexpress.com/item/1005006528632637.html?) 50.59GBP
+	[GMK21 Numpad](https://www.aliexpress.com/item/1005006904674472.html?) 26.19GBP
+	[Durock Ice King Switches 110pcs](https://www.aliexpress.com/item/1005006528632637.html?) 51.79GBP
 	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
-	TOTAL 170.19GBP
-	^ I want to use a mix of the Womier keycaps with my KBDFans keycaps on the Keychron K8 Max
+	TOTAL 197.58GB
+	^ buying Numpad for specific use cases such as driving planes on GTA
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 129.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
@@ -215,8 +216,8 @@ kanban-plugin: board
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 74.73GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
-- [ ] ## This leaves me with 1,207.34/3,000GBP.
-- [ ] I will then need to split 1,207.34GBP across the three months of Term #2; about 402GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,179.95/3,000GBP.
+- [ ] I will then need to split 1,179.95GBP across the three months of Term #2; about 393GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
