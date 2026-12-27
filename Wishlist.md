@@ -177,7 +177,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,923.64GBP
+## Term #2<br>TOTAL 1,932.63GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -204,11 +204,12 @@ kanban-plugin: board
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 74.73GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
 - [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
+	[ThinkCentre M90 series vertical stand](https://www.ebay.co.uk/itm/177793606963?) 8.99GBP
 	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
 	store games and any other large files via USB storage
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] ## This leaves me with 1,076.36/3,000GBP.
-- [ ] I will then need to split 1,076.36GBP across the three months of Term #2; about 358GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,067.37/3,000GBP.
+- [ ] I will then need to split 1,067.37GBP across the three months of Term #2; about 355GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
