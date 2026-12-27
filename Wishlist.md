@@ -12,6 +12,16 @@ kanban-plugin: board
 - [ ] [Amazon Basics Phone Tripod](https://amzn.eu/d/0gajal07) 8.30GBP
 - [ ] [Nintendo 64 Print](https://www.etsy.com/uk/listing/793256481/nintendo-n64-risograph-print) 17.50GBP
 - [ ] [Mario Block keycap](https://www.etsy.com/uk/listing/1680896688/mystery-box-keycap-yellow-zinc-alloy) 20.99GBP
+- [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
+- [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
+	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
+	store games and any other large files via USB storage
+- [ ] >[!Stickers]-
+	>[Metal Sonic Vinyl sticker](https://www.etsy.com/uk/listing/1472951998/metal-sonic-holo-detail-3in-vinyl) 3.99GBP
+	>[Knuckles Vinyl sticker](https://www.etsy.com/uk/listing/1472957376/knuckles-holo-detail-3in-vinyl-sticker) 3.99GBP
+	>[Triforce Vinyl sticker](https://www.etsy.com/uk/listing/1593429804/triforce-vinyl-waterproof-die-cut) 4.64GBP
+	>[Kokiri Shield Vinyl sticker](https://www.etsy.com/uk/listing/4342956338/kokiri-vinyl-waterproof-die-cut-sticker) 4.64GBP
+	>[Sonic the Hedgehog Mega Drive Vinyl sticker](https://www.etsy.com/uk/listing/4512248757/sonic-the-hedgehog-sega-mega-drive) 5.49GBP
 - [ ] >[!Games]-
 	> - [The Typing of the Dead: Overkill Collection](https://www.loaded.com/the-typing-of-the-dead-overkill-collection-pc-steam) 4.19GBP
 	> - [Just Cause 3 XXL](https://www.loaded.com/just-cause-3-xxl-pc) 4.69GBP
@@ -201,6 +211,7 @@ kanban-plugin: board
 	> [Ship of Harkinian](https://portmaster.games/port/?name=soh)
 	> [2Ship2Harkinian](https://portmaster.games/port/?name=soh2)
 	> [Sonic Mania](https://portmaster.games/port/?name=sonic.mania)
+	> [Sonic Triple Trouble 16-Bit](https://portmaster.games/port/?name=sonictt16b) 
 	> [Sonic Robo Blast 2](https://portmaster.games/port/?name=srb2)
 	> [Shovel Knight Treasure Trove](https://portmaster.games/port/?name=shovel.knight)
 	> [Ghostship (Super Mario 64)](https://portmaster.games/port/?name=ghostship)
