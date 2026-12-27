@@ -12,10 +12,6 @@ kanban-plugin: board
 - [ ] [Amazon Basics Phone Tripod](https://amzn.eu/d/0gajal07) 8.30GBP
 - [ ] [Nintendo 64 Print](https://www.etsy.com/uk/listing/793256481/nintendo-n64-risograph-print) 17.50GBP
 - [ ] [Mario Block keycap](https://www.etsy.com/uk/listing/1680896688/mystery-box-keycap-yellow-zinc-alloy) 20.99GBP
-- [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
-	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
-	store games and any other large files via USB storage
 - [ ] >[!Stickers]-
 	>[Metal Sonic Vinyl sticker](https://www.etsy.com/uk/listing/1472951998/metal-sonic-holo-detail-3in-vinyl) 3.99GBP
 	>[Knuckles Vinyl sticker](https://www.etsy.com/uk/listing/1472957376/knuckles-holo-detail-3in-vinyl-sticker) 3.99GBP
@@ -187,7 +183,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,820.05GBP
+## Term #2<br>TOTAL 1,910.66GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -227,8 +223,12 @@ kanban-plugin: board
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 74.73GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
-- [ ] ## This leaves me with 1,179.95/3,000GBP.
-- [ ] I will then need to split 1,179.95GBP across the three months of Term #2; about 393GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
+	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
+	store games and any other large files via USB storage
+- [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
+- [ ] ## This leaves me with 1,089.34/3,000GBP.
+- [ ] I will then need to split 1,089.34GBP across the three months of Term #2; about 363GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
