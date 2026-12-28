@@ -177,7 +177,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,932.63GBP
+## Term #2<br>TOTAL 1,867.63GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -195,7 +195,6 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
-- [ ] TrimUI Brick Hammer from Habib 65GBP
 - [ ] [ASUS ROG Ally X, 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPARC72LANH007W1BB) 550GBP
 	[JSAUX 7-in-1 Docking Station](https://amzn.eu/d/0fVKpCIp) 29.99GBP
 	
@@ -208,8 +207,8 @@ kanban-plugin: board
 	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
 	store games and any other large files via USB storage
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] ## This leaves me with 1,067.37/3,000GBP.
-- [ ] I will then need to split 1,067.37GBP across the three months of Term #2; about 355GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,132.37/3,000GBP.
+- [ ] I will then need to split 1,132.37GBP across the three months of Term #2; about 377GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
