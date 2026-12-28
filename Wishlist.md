@@ -151,7 +151,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,796.14GBP
+## Term #2<br>TOTAL 1,797.99GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Black, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTBUNLB) 510GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -161,8 +161,8 @@ kanban-plugin: board
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
 	[GMK21 Numpad](https://www.aliexpress.com/item/1005006904674472.html?) 26.19GBP
 	[Durock Ice King Switches 110pcs](https://www.aliexpress.com/item/1005006528632637.html?) 51.79GBP
-	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
-	TOTAL 197.58GB
+	[GLORIOUS GBPT Cherry Keycaps Arctic White](https://amzn.eu/d/05E7SSXZ) 25.45GBP
+	TOTAL 199.43GB
 	^ buying Numpad for specific use cases such as driving planes on GTA
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
@@ -182,8 +182,8 @@ kanban-plugin: board
 	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
 	store games and any other large files via USB storage
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] ## This leaves me with 1,203.86/3,000GBP.
-- [ ] I will then need to split 1,203.86GBP across the three months of Term #2; about 401GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,202.01/3,000GBP.
+- [ ] I will then need to split 1,202.01GBP across the three months of Term #2; about 400GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
