@@ -181,7 +181,6 @@ kanban-plugin: board
 
 - [ ] [Samsung S24 Ultra, Titanium Violet, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTVUNLB) 495GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
-	[UGREEN Nexode 100W charger](https://amzn.eu/d/01rNoVjB) 32.97GBP
 - [ ] [Moondrop Quarks Earphone](https://amzn.eu/d/0i66q4jE) 14.99GBP
 - [ ] [Keychron K8 Max White](https://www.keychron.com/products/keychron-k8-max-qmk-wireless-mechanical-keyboard?variant=42357903982681) 96GBP~ (converted from 124.99USD)
 	[GMK21 Numpad](https://www.aliexpress.com/item/1005006904674472.html?) 26.19GBP
@@ -197,8 +196,9 @@ kanban-plugin: board
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [ASUS ROG Ally X, 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPARC72LANH007W1BB) 550GBP
 	[JSAUX 7-in-1 Docking Station](https://amzn.eu/d/0fVKpCIp) 29.99GBP
+	[UGREEN Nexode 100W charger](https://amzn.eu/d/01rNoVjB) 32.97GBP
 	
-	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with ES-DE, using the XMB theme; I can run Stremio from ES-DE alongside YouTube via VacuumTube for a TV viewing experience with a browsing action set for easy viewing via controller
+	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with Steam Big Picture; I can add Stremio and VacuumTube for entertainment viewing with controller presets for easy browsing, adding emulated games and recomps with Steam ROM Manager, using plugins and themes through Decky Loader
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 74.73GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 78.65GBP
