@@ -177,7 +177,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,890.59GBP
+## Term #2<br>TOTAL 1,877.61GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Black, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTBUNLB) 510GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -187,8 +187,7 @@ kanban-plugin: board
 	[GMK21 Numpad](https://www.aliexpress.com/item/1005006904674472.html?) 26.19GBP
 	[Durock Ice King Switches 110pcs](https://www.aliexpress.com/item/1005006528632637.html?) 51.79GBP
 	[Womier Double-PBT Cherry White Keycaps](https://amzn.eu/d/0ex7Avcq) 23.60GBP
-	[Ocean Ink keycap set](https://www.etsy.com/uk/listing/1352057257/ocean-ink-keycap-set-pbt-keycaps-for) 12.98GBP
-	TOTAL 210.56GB
+	TOTAL 197.58GB
 	^ buying Numpad for specific use cases such as driving planes on GTA
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 129.99GBP
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
@@ -208,8 +207,8 @@ kanban-plugin: board
 	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
 	store games and any other large files via USB storage
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] ## This leaves me with 1,109.41/3,000GBP.
-- [ ] I will then need to split 1,109.41GBP across the three months of Term #2; about 369GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,122.39/3,000GBP.
+- [ ] I will then need to split 1,122.39GBP across the three months of Term #2; about 374GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
