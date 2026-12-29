@@ -12,6 +12,7 @@ kanban-plugin: board
 - [ ] [Amazon Basics Phone Tripod](https://amzn.eu/d/0gajal07) 8.30GBP
 - [ ] [Nintendo 64 Print](https://www.etsy.com/uk/listing/793256481/nintendo-n64-risograph-print) 17.50GBP
 - [ ] [Mario Block keycap](https://www.etsy.com/uk/listing/1680896688/mystery-box-keycap-yellow-zinc-alloy) 20.99GBP
+- [ ] [GLORIOUS GPBT Aura Keycaps](https://amzn.eu/d/07kOBsdo) 8.97GBP
 - [ ] >[!Islamic Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
