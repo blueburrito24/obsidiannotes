@@ -13,6 +13,7 @@ kanban-plugin: board
 - [ ] [Nintendo 64 Print](https://www.etsy.com/uk/listing/793256481/nintendo-n64-risograph-print) 17.50GBP
 - [ ] [Mario Block keycap](https://www.etsy.com/uk/listing/1680896688/mystery-box-keycap-yellow-zinc-alloy) 20.99GBP
 - [ ] [GLORIOUS GPBT Aura Keycaps](https://amzn.eu/d/07kOBsdo) 8.97GBP
+- [ ] [tomtoc Compact EDC Sling Bag for 14 Inch MacBook Pro](https://amzn.eu/d/0fZsZeIo) 52.99GBP
 - [ ] >[!Islamic Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
@@ -152,7 +153,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,827.85GBP
+## Term #2<br>TOTAL 1,823.97GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Black, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTBUNLB) 510GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -176,15 +177,15 @@ kanban-plugin: board
 	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with Steam Big Picture; I can add Stremio and VacuumTube for entertainment viewing with controller presets for easy browsing, adding emulated games and recomps with Steam ROM Manager, using plugins and themes through Decky Loader
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 	[8BitDo Ultimate 2C Wired](https://amzn.eu/d/0gF0Ldfw) 14.99GBP
-- [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 99.08GBP
+- [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 95.20GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 96.64GBP
 - [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
 	[ThinkCentre M90 series vertical stand](https://www.ebay.co.uk/itm/177793606963?) 8.99GBP
 	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
 	store games and any other large files via USB storage
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] ## This leaves me with 1,172.15/3,000GBP.
-- [ ] I will then need to split 1,172.15GBP across the three months of Term #2; about 390GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,176.03/3,000GBP.
+- [ ] I will then need to split 1,176.03GBP across the three months of Term #2; about 392GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
