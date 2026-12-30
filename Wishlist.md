@@ -13,7 +13,6 @@ kanban-plugin: board
 - [ ] [Nintendo 64 Print](https://www.etsy.com/uk/listing/793256481/nintendo-n64-risograph-print) 17.50GBP
 - [ ] [Mario Block keycap](https://www.etsy.com/uk/listing/1680896688/mystery-box-keycap-yellow-zinc-alloy) 20.99GBP
 - [ ] [GLORIOUS GPBT Aura Keycaps](https://amzn.eu/d/07kOBsdo) 8.97GBP
-- [ ] [Loft bed frame](https://www.ikea.com/gb/en/p/tuffing-loft-bed-frame-dark-grey-90299449/) 129GBP
 - [ ] >[!Islamic Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
@@ -25,6 +24,20 @@ kanban-plugin: board
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
 	> - [An-Nasihah Islamic Curriculum Books](https://an-nasihah.com/products/) 6-13GBP per book
+- [ ] >[!Wii and accessories]-
+	>[two Wii nunchucks](https://zenmarket.jp/product.aspx?shop=rakuma&itemCode=e06ba7d9777e593f80ea56ed7c76256d) 4.94GBP
+	>[Wii with all cables and one Wiimote, nunchuck](https://zenmarket.jp/product.aspx?shop=rakuma&itemCode=a5dbbb9892f55cf7f4cff497a6a5646b) 24.68GBP
+	>[Mario and Luigi edition Wiimotes and Wii Wheels](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m73949952739) 22.69GBP
+	>[Wii Controller Pro gold](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m55781059393) 14.62GBP
+	>[Wii Fit Balance Board](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m32558377931) 10.08GBP
+	>[OSTENT 2-in-1 Wiimote](https://amzn.eu/d/0e1ZSCGP) 14.99GBP
+	>[OSTENT Wiimote charging station + 4 battery packs](https://amzn.eu/d/0dM5SgL2) 16GBP
+	>[Wii UK power cables](https://amzn.eu/d/0iOYxuFh) 13.98GBP
+	>[MAYFLASH Wii HDMI adapter](https://amzn.eu/d/00UGPS2O) 18.99GBP
+	>[Seagate Portable 1TB HDD](https://amzn.eu/d/0aaLu8FB) 65.99GBP
+	>[SANDISK Ultra 128GB SD Card](https://amzn.eu/d/027vF2tW) 28.90GBP
+	
+	https://wii.hacks.guide/
 
 
 ## Recipes
@@ -196,6 +209,14 @@ kanban-plugin: board
 
 - [ ] During this term I want to save 2,000GBP of my 3,100GBP.
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
+- [ ] [IKEA TARVA single white bedframe](https://www.ikea.com/gb/en/p/tarva-bed-frame-white-stained-luroey-s09553992/) 99GBP
+	[IKEA AFJALL single firm foam mattress](https://www.ikea.com/gb/en/p/afjaell-foam-mattress-medium-firm-white-50569909/) 99GBP
+	[IKEA BARGLIM single fitted white sheet](https://www.ikea.com/gb/en/p/baerglim-fitted-sheet-white-50621455/) 5GBP for two
+	[IKEA SAFFEROT single duvet](https://www.ikea.com/gb/en/p/saefferot-duvet-12-tog-90538483/) 20GBP
+	[IKEA SANDGRASMAL Pillow](https://www.ikea.com/gb/en/p/sandgraesmal-pillow-40544882/) 3GBP
+	[IKEA CYMBALBOMMA single duvet cover and pillowcase, white/blue](https://www.ikea.com/gb/en/p/cymbalblomma-duvet-cover-and-pillowcase-white-blue-40546956/) 5GBP
+	[IKEA SORGMANTEL single duvet cover and pillowcase, white/green](https://www.ikea.com/gb/en/p/sorgmantel-duvet-cover-and-pillowcase-white-green-50549493/) 10GBP
+	TOTAL 241GBP
 - [ ] There isn't much to do in the third term so I would just put the 2,000GBP away in my savings, spend as I need to from the leftover 1,100GBP during the term and afterwards put away whatever is left.
 
 
