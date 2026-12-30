@@ -13,7 +13,7 @@ kanban-plugin: board
 - [ ] [Nintendo 64 Print](https://www.etsy.com/uk/listing/793256481/nintendo-n64-risograph-print) 17.50GBP
 - [ ] [Mario Block keycap](https://www.etsy.com/uk/listing/1680896688/mystery-box-keycap-yellow-zinc-alloy) 20.99GBP
 - [ ] [GLORIOUS GPBT Aura Keycaps](https://amzn.eu/d/07kOBsdo) 8.97GBP
-- [ ] [tomtoc Compact EDC Sling Bag for 14 Inch MacBook Pro](https://amzn.eu/d/0fZsZeIo) 52.99GBP
+- [ ] [Loft bed frame](https://www.ikea.com/gb/en/p/tuffing-loft-bed-frame-dark-grey-90299449/) 129GBP
 - [ ] >[!Islamic Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
@@ -153,7 +153,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,937.93GBP
+## Term #2<br>TOTAL 1,990.92GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Black, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTBUNLB) 510GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -186,8 +186,9 @@ kanban-plugin: board
 	^ use [Debian](https://www.debian.org/distrib/) and SSH into the computer to manage self-hosted programs like RomM
 	store games and any other large files via USB storage
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] ## This leaves me with 1,062.07/3,000GBP.
-- [ ] I will then need to split 1,062.07GBP across the three months of Term #2; about 354GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] [tomtoc Compact EDC Sling Bag for 14 Inch MacBook Pro](https://amzn.eu/d/0fZsZeIo) 52.99GBP
+- [ ] ## This leaves me with 1,009.08/3,000GBP.
+- [ ] I will then need to split 1,009.08GBP across the three months of Term #2; about 336GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
