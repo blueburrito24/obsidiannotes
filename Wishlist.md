@@ -217,6 +217,7 @@ kanban-plugin: board
 	>[Seagate Portable 1TB HDD](https://amzn.eu/d/0aaLu8FB) 65.99GBP
 	>[SANDISK Ultra 128GB SD Card](https://amzn.eu/d/027vF2tW) 28.90GBP
 	
+	TOTAL 235.86GBP
 	https://wii.hacks.guide/
 - [ ] There isn't much to do in the third term so I would just put the 2,000GBP away in my savings, spend as I need to from the leftover 1,100GBP during the term and afterwards put away whatever is left.
 
