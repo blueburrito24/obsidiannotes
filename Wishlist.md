@@ -24,20 +24,6 @@ kanban-plugin: board
 	> - [The Concise Collection on Creed and Tauhid](https://darussalam.uk/products/the-concise-collection-on-creed-and-tauhid) 10GBP
 	> - [The Etiquette of Congregational Prayer](https://salafibookstore.com/product/the-etiquette-of-congregational-prayer/) 1.75GBP
 	> - [An-Nasihah Islamic Curriculum Books](https://an-nasihah.com/products/) 6-13GBP per book
-- [ ] >[!Wii and accessories]-
-	>[two Wii nunchucks](https://zenmarket.jp/product.aspx?shop=rakuma&itemCode=e06ba7d9777e593f80ea56ed7c76256d) 4.94GBP
-	>[Wii with all cables and one Wiimote, nunchuck](https://zenmarket.jp/product.aspx?shop=rakuma&itemCode=a5dbbb9892f55cf7f4cff497a6a5646b) 24.68GBP
-	>[Mario and Luigi edition Wiimotes and Wii Wheels](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m73949952739) 22.69GBP
-	>[Wii Controller Pro gold](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m55781059393) 14.62GBP
-	>[Wii Fit Balance Board](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m32558377931) 10.08GBP
-	>[OSTENT 2-in-1 Wiimote](https://amzn.eu/d/0e1ZSCGP) 14.99GBP
-	>[OSTENT Wiimote charging station + 4 battery packs](https://amzn.eu/d/0dM5SgL2) 16GBP
-	>[Wii UK power cables](https://amzn.eu/d/0iOYxuFh) 13.98GBP
-	>[MAYFLASH Wii HDMI adapter](https://amzn.eu/d/00UGPS2O) 18.99GBP
-	>[Seagate Portable 1TB HDD](https://amzn.eu/d/0aaLu8FB) 65.99GBP
-	>[SANDISK Ultra 128GB SD Card](https://amzn.eu/d/027vF2tW) 28.90GBP
-	
-	https://wii.hacks.guide/
 
 
 ## Recipes
@@ -218,6 +204,20 @@ kanban-plugin: board
 	[IKEA CYMBALBOMMA single duvet cover and pillowcase, white/blue](https://www.ikea.com/gb/en/p/cymbalblomma-duvet-cover-and-pillowcase-white-blue-40546956/) 5GBP
 	[IKEA SORGMANTEL single duvet cover and pillowcase, white/green](https://www.ikea.com/gb/en/p/sorgmantel-duvet-cover-and-pillowcase-white-green-50549493/) 10GBP
 	TOTAL 241GBP
+- [ ] >[!Wii and accessories]-
+	>[two Wii nunchucks](https://zenmarket.jp/product.aspx?shop=rakuma&itemCode=e06ba7d9777e593f80ea56ed7c76256d) 4.94GBP
+	>[Wii with all cables and one Wiimote, nunchuck](https://zenmarket.jp/product.aspx?shop=rakuma&itemCode=a5dbbb9892f55cf7f4cff497a6a5646b) 24.68GBP
+	>[Mario and Luigi edition Wiimotes and Wii Wheels](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m73949952739) 22.69GBP
+	>[Wii Controller Pro gold](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m55781059393) 14.62GBP
+	>[Wii Fit Balance Board](https://zenmarket.jp/product.aspx?shop=mercari&itemCode=m32558377931) 10.08GBP
+	>[OSTENT 2-in-1 Wiimote](https://amzn.eu/d/0e1ZSCGP) 14.99GBP
+	>[OSTENT Wiimote charging station + 4 battery packs](https://amzn.eu/d/0dM5SgL2) 16GBP
+	>[Wii UK power cables](https://amzn.eu/d/0iOYxuFh) 13.98GBP
+	>[MAYFLASH Wii HDMI adapter](https://amzn.eu/d/00UGPS2O) 18.99GBP
+	>[Seagate Portable 1TB HDD](https://amzn.eu/d/0aaLu8FB) 65.99GBP
+	>[SANDISK Ultra 128GB SD Card](https://amzn.eu/d/027vF2tW) 28.90GBP
+	
+	https://wii.hacks.guide/
 - [ ] There isn't much to do in the third term so I would just put the 2,000GBP away in my savings, spend as I need to from the leftover 1,100GBP during the term and afterwards put away whatever is left.
 
 
