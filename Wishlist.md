@@ -150,7 +150,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 1,757.48GBP
+## Term #2<br>TOTAL 1,733.67GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Black, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTBUNLB) 510GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
@@ -160,9 +160,9 @@ kanban-plugin: board
 - [ ] 27in 1440p 180Hz monitor from Habib 80 
 	[HUANUO Monitor Arm x2](https://amzn.eu/d/0aBtOJem) 33.96GBP
 - [ ] [GMK104 WHITE](https://www.aliexpress.com/item/1005007806871217.html) 48.29GBP
-	[Durock Ice King Switches 110pcs](https://www.aliexpress.com/item/1005006528632637.html?) 50.39GBP
+	[Gateron Milky Yellow Pro 110pcs](https://www.aliexpress.com/item/1005007039372956.html?) 26.58GBP
 	[Cherry White keycaps 125pcs](https://www.aliexpress.com/item/1005006471485316.html) 11.19GBP
-	TOTAL 109.87GB
+	TOTAL 86.06GB
 - [ ] [Foot rest](https://amzn.eu/d/0jhMbzPc) 16.99GBP
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
@@ -179,8 +179,8 @@ kanban-plugin: board
 - [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
 	[ThinkCentre M90 series vertical stand](https://www.ebay.co.uk/itm/177793606963?) 8.99GBP
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] ## This leaves me with 1,242.52/3,000GBP.
-- [ ] I will then need to split 1,242.52GBP across the three months of Term #2; about 414GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,266.33/3,000GBP.
+- [ ] I will then need to split 1,266.33GBP across the three months of Term #2; about 422GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
