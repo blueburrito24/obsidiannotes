@@ -166,7 +166,7 @@ kanban-plugin: board
 	^ this money will mostly go towards fees on my figure purchases, also bobacustom super hero gohan boots if they release
 
 
-## Term #2<br>TOTAL 2,000.92GBP
+## Term #2<br>TOTAL 2,060.92GBP
 
 - [ ] [Samsung S24 Ultra, Titanium Black, 256GB, Grade B Unlocked](https://uk.webuy.com/product-detail?id=SSAMS928B256GTBUNLB) 510GBP
 	[RHINOSHIELD Spider-Man case](https://rhinoshield.uk/design-studio/collections/spider-man/SPD13?identification=solidsuit&device=samsung-galaxy-s24-ultra&device_color=black-525252&product_line=69&spec=52&from=ip_page) 39.99GBP
@@ -201,8 +201,9 @@ kanban-plugin: board
 	store games and any other large files via USB storage
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
 - [ ] [tomtoc Compact EDC Sling Bag for 14 Inch MacBook Pro](https://amzn.eu/d/0fZsZeIo) 52.99GBP
-- [ ] ## This leaves me with 999.08/3,000GBP.
-- [ ] I will then need to split 999.08.08GBP across the three months of Term #2; about 333GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ChatGPT Plus 20GBP per month
+- [ ] ## This leaves me with 939.08/3,000GBP.
+- [ ] I will then need to split 969.08.08GBP across the three months of Term #2; about 313GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
