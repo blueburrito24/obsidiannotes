@@ -192,7 +192,7 @@ kanban-plugin: board
 	
 	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with Steam Big Picture; I can add Stremio and VacuumTube for entertainment viewing with controller presets for easy browsing, adding emulated games and recomps with Steam ROM Manager, using plugins and themes through Decky Loader
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
-	[8BitDo Ultimate 2C Wired](https://amzn.eu/d/0gF0Ldfw) 14.99GBP
+	[8BitDo Ultimate 2C Wired](https://shop.8bitdo.com/products/8bitdo-ultimate-2c-wired-controller?variant=44277833629873) 14.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 95.20GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 96.64GBP
 - [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
