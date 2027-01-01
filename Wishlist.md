@@ -104,7 +104,7 @@ kanban-plugin: board
 - [ ] [Desert](https://www.youtube.com/watch?v=zOREN7bwZHU)
 
 
-## Term #2<br>TOTAL 1,505.13GBP
+## Term #2<br>TOTAL 1,500.13GBP
 
 - [ ] [Samsung Galaxy S24 Ultra 256GB Titanium Yellow, Unlocked B](https://uk.webuy.com/product-detail/?id=SSAMS928B256GTYUNLB) 480GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
@@ -122,7 +122,7 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
-- [ ] [Xbox Nano Controller](https://amzn.eu/d/0hO0tgC5) 44.99GBP
+- [ ] [8BitDo SN30 Pro Bluetooth HE Purple](https://amzn.eu/d/0j4gDvBS) 39.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 75.48GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 62.16GBP
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
@@ -140,8 +140,8 @@ kanban-plugin: board
 - [ ] 27in 1440p 180Hz monitor from Habib 80
 	[HUANUO Monitor Arm x2](https://amzn.eu/d/0aBtOJem) 33.96GBP
 	^ buy in February
-- [ ] ## This leaves me with 1,494.87/3,000GBP.
-- [ ] I will then need to split 1,494.87GBP across the three months of Term #2; about 498GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,499.87/3,000GBP.
+- [ ] I will then need to split 1,499.87GBP across the three months of Term #2; about 499GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
