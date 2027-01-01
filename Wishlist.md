@@ -109,8 +109,11 @@ kanban-plugin: board
 - [ ] [Samsung Galaxy S24 Ultra 256GB Titanium Yellow, Unlocked B](https://uk.webuy.com/product-detail/?id=SSAMS928B256GTYUNLB) 480GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
 	[Spigen EZ Fit Screen Protector 2-Pack](https://amzn.eu/d/09q2IkdN) 21.05GBP
-- [ ] [Moondrop Quark2 Earphones USB-C](https://amzn.eu/d/0dvA89iy) 16.99GBP
+	[UGREEN Nexode 100W charger 5-in-1](https://amzn.eu/d/0dJID6SU) 32.97GBP
+	[Moondrop Quark2 Earphones USB-C](https://amzn.eu/d/0dvA89iy) 16.99GBP
+	TOTAL 572GBP
 - [ ] [Dell OptiPlex 3060 Micro PC, 8GB RAM, i5-8500T, 240GB SSD, No Wi-FI](https://www.ebay.co.uk/itm/307362977397?) 101.93GBP
+- [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
 - [ ] [GMK104 WHITE](https://www.aliexpress.com/item/1005007806871217.html) 48.29GBP
 	[Gateron Milky Yellow Pro 110pcs](https://www.aliexpress.com/item/1005007039372956.html?) 26.58GBP
 	[Cherry White keycaps 125pcs](https://www.aliexpress.com/item/1005006471485316.html) 11.19GBP
@@ -120,27 +123,19 @@ kanban-plugin: board
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 75.48GBP
-- [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 57.97GBP
+- [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 62.16GBP
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] 27in 1440p 180Hz monitor from Habib 80
 	[HUANUO Monitor Arm x2](https://amzn.eu/d/0aBtOJem) 33.96GBP
 	^ buy in February
-- [ ] [ASUS ROG Ally X, 1TB, 24GB RAM](https://uk.webuy.com/product-detail/?id=SHGPARC72LANH007W1BB) 550GBP
-	[JSAUX 7-in-1 Docking Station](https://amzn.eu/d/0fVKpCIp) 29.99GBP
-	[UGREEN Nexode 100W charger](https://amzn.eu/d/01rNoVjB) 32.97GBP
-	[ASUS ROG Ally X Travel Case](https://uk.webuy.com/product-detail/?id=195553995580) 10GBP
-	[JSAUX ROG Ally X Screen Protector](https://amzn.eu/d/09YsbLL6) 9.99GBP
-	
-	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with Steam Big Picture; I can add Stremio and VacuumTube for entertainment viewing with controller presets for easy browsing, adding emulated games and recomps with Steam ROM Manager, using plugins and themes through Decky Loader
-- [ ] ## This leaves me with 1,264.09/3,000GBP.
-- [ ] I will then need to split 1,264.09GBP across the three months of Term #2; about 421GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,735.87/3,000GBP.
+- [ ] I will then need to split 1,735.87GBP across the three months of Term #2; about 578GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
 
 - [ ] During this term I want to save 2,000GBP of my 3,100GBP.
-- [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
 - [ ] [IKEA TARVA single white bedframe](https://www.ikea.com/gb/en/p/tarva-bed-frame-white-stained-luroey-s09553992/) 99GBP
 	[IKEA AFJALL single firm foam mattress](https://www.ikea.com/gb/en/p/afjaell-foam-mattress-medium-firm-white-50569909/) 99GBP
 	[IKEA BARGLIM single fitted white sheet](https://www.ikea.com/gb/en/p/baerglim-fitted-sheet-white-50621455/) 5GBP for two
