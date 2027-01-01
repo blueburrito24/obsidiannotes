@@ -102,7 +102,7 @@ kanban-plugin: board
 - [ ] [Desert](https://www.youtube.com/watch?v=zOREN7bwZHU)
 
 
-## Term #2<br>TOTAL 1,578.09GBP
+## Term #2<br>TOTAL 1,600.32GBP
 
 - [ ] [Samsung Galaxy S24 Ultra 256GB Titanium Yellow, Unlocked B](https://uk.webuy.com/product-detail/?id=SSAMS928B256GTYUNLB) 480GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
@@ -110,7 +110,7 @@ kanban-plugin: board
 	[UGREEN Nexode 100W charger 5-in-1](https://amzn.eu/d/0dJID6SU) 32.97GBP
 	[Moondrop Quark2 Earphones USB-C](https://amzn.eu/d/0dvA89iy) 16.99GBP
 	TOTAL 572GBP
-- [ ] [Dell OptiPlex 3060 Micro PC, 8GB RAM, i5-8500T, 240GB SSD, No Wi-FI](https://www.ebay.co.uk/itm/307362977397?) 101.93GBP
+- [ ] [Dell OptiPlex 3060 Micro PC, 8GB RAM, i5-8500T, 240GB SSD](https://www.ebay.co.uk/itm/168952114628) 124.16GBP
 - [ ] [kobo clara BW](https://ereader.kobo.com/en-gb/products/kobo-clara-bw) 149.99GBP
 - [ ] [GMK104 WHITE](https://www.aliexpress.com/item/1005007806871217.html) 48.29GBP
 	[Gateron Milky Yellow Pro 110pcs](https://www.aliexpress.com/item/1005007039372956.html?) 26.58GBP
@@ -139,8 +139,8 @@ kanban-plugin: board
 	[HUANUO Monitor Arm x2](https://amzn.eu/d/0aBtOJem) 33.96GBP
 	[UGREEN DisplayPort Cable 2M 2pcs](https://amzn.eu/d/096LSDYk) 15.98GBP
 	^ buy in February
-- [ ] ## This leaves me with 1,421.91/3,000GBP.
-- [ ] I will then need to split 1,421.91GBP across the three months of Term #2; about 473GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,399.68/3,000GBP.
+- [ ] I will then need to split 1,399.68GBP across the three months of Term #2; about 466GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
