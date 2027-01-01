@@ -9,8 +9,6 @@ kanban-plugin: board
 - [ ] [the gym group, one stop, off-peak hours](https://www.thegymgroup.com/find-a-gym/birmingham-gyms/birmingham-perry-barr/) 26.99GBP/month
 	^ 101.96GBP per term
 - [ ] [Dog Ningen Vol 1](https://www.amazon.co.uk/Dog-Ningen-Vol-Dh-Animations/dp/B09BGLWYQW) 10.99GBP
-- [ ] [Amazon Basics Phone Tripod](https://amzn.eu/d/0gajal07) 8.30GBP
-- [ ] [Nintendo 64 Print](https://www.etsy.com/uk/listing/793256481/nintendo-n64-risograph-print) 17.50GBP
 - [ ] >[!Islamic Books]-
 	> - [Ibn Taymiyyah on the Oneness of God](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-the-oneness-of-god) 6GBP
 	> - [Ibn Taymiyyah on Creation ex Materia](https://www.daral-arqam.co.uk/products/ibn-taymiyyah-on-creation-ex-materia?) 13GBP
