@@ -104,7 +104,7 @@ kanban-plugin: board
 - [ ] [Desert](https://www.youtube.com/watch?v=zOREN7bwZHU)
 
 
-## Term #2<br>TOTAL 1,709.71GBP
+## Term #2<br>TOTAL 1,716.21GBP
 
 - [ ] [Samsung Galaxy S24 Ultra 256GB Titanium Yellow, Unlocked B](https://uk.webuy.com/product-detail/?id=SSAMS928B256GTYUNLB) 480GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
@@ -125,16 +125,17 @@ kanban-plugin: board
 	[JSAUX 7-in-1 Docking Station](https://amzn.eu/d/0fVKpCIp) 29.99GBP
 	[UGREEN Nexode 100W charger](https://amzn.eu/d/01rNoVjB) 32.97GBP
 	[ASUS ROG Ally X Travel Case](https://uk.webuy.com/product-detail/?id=195553995580) 10GBP
+	[JSAUX ROG Ally X Screen Protector](https://amzn.eu/d/09YsbLL6) 9.99GBP
 	
 	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with Steam Big Picture; I can add Stremio and VacuumTube for entertainment viewing with controller presets for easy browsing, adding emulated games and recomps with Steam ROM Manager, using plugins and themes through Decky Loader
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
-- [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 78.97GBP
+- [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 75.48GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 57.97GBP
 - [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
 	[ThinkCentre M90 series vertical stand](https://www.ebay.co.uk/itm/177793606963?) 8.99GBP
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
-- [ ] ## This leaves me with 1,290.29/3,000GBP.
-- [ ] I will then need to split 1,290.29GBP across the three months of Term #2; about 430GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,283.79/3,000GBP.
+- [ ] I will then need to split 1,283.79GBP across the three months of Term #2; about 427GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
