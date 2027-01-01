@@ -134,7 +134,7 @@ kanban-plugin: board
 	[ThinkCentre M90 series vertical stand](https://www.ebay.co.uk/itm/177793606963?) 8.99GBP
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
 - [ ] ## This leaves me with 1,290.29/3,000GBP.
-- [ ] I will then need to split 1,290.29GBP across the three months of Term #2; about 439GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] I will then need to split 1,290.29GBP across the three months of Term #2; about 430GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
