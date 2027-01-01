@@ -102,7 +102,7 @@ kanban-plugin: board
 - [ ] [Desert](https://www.youtube.com/watch?v=zOREN7bwZHU)
 
 
-## Term #2<br>TOTAL 1,500.13GBP
+## Term #2<br>TOTAL 1,514.11GBP
 
 - [ ] [Samsung Galaxy S24 Ultra 256GB Titanium Yellow, Unlocked B](https://uk.webuy.com/product-detail/?id=SSAMS928B256GTYUNLB) 480GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
@@ -137,9 +137,10 @@ kanban-plugin: board
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] 27in 1440p 180Hz monitor from Habib 80
 	[HUANUO Monitor Arm x2](https://amzn.eu/d/0aBtOJem) 33.96GBP
+	[UGREEN DisplayPort Cable 2M 2pcs](https://amzn.eu/d/096LSDYk) 15.98GBP
 	^ buy in February
-- [ ] ## This leaves me with 1,499.87/3,000GBP.
-- [ ] I will then need to split 1,499.87GBP across the three months of Term #2; about 499GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,485.89/3,000GBP.
+- [ ] I will then need to split 1,485.89GBP across the three months of Term #2; about 495GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
