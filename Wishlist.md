@@ -104,7 +104,7 @@ kanban-plugin: board
 - [ ] [Desert](https://www.youtube.com/watch?v=zOREN7bwZHU)
 
 
-## Term #2<br>TOTAL 1,735.91GBP
+## Term #2<br>TOTAL 1,505.13GBP
 
 - [ ] [Samsung Galaxy S24 Ultra 256GB Titanium Yellow, Unlocked B](https://uk.webuy.com/product-detail/?id=SSAMS928B256GTYUNLB) 480GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
@@ -122,28 +122,31 @@ kanban-plugin: board
 - [ ] [UGREEN Full HD Webcam](https://amzn.eu/d/0gMmFSOn) 15.99GBP
 - [ ] [Compressed Air Duster for cleaning tech](https://amzn.eu/d/0awT7Pqh) 20.99GBP
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
+- [ ] [Xbox Nano Controller](https://amzn.eu/d/0hO0tgC5) 44.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 75.48GBP
 - [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 62.16GBP
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
+- [ ] >[!Single bed from IKEA]-
+	> [IKEA TARVA single white bedframe](https://www.ikea.com/gb/en/p/tarva-bed-frame-white-stained-luroey-s09553992/) 99GBP
+	> [IKEA AFJALL single firm foam mattress](https://www.ikea.com/gb/en/p/afjaell-foam-mattress-medium-firm-white-50569909/) 99GBP
+	> [IKEA BARGLIM single fitted white sheet](https://www.ikea.com/gb/en/p/baerglim-fitted-sheet-white-50621455/) 5GBP for two
+	> [IKEA SAFFEROT single duvet](https://www.ikea.com/gb/en/p/saefferot-duvet-12-tog-90538483/) 20GBP
+	> [IKEA SANDGRASMAL Pillow](https://www.ikea.com/gb/en/p/sandgraesmal-pillow-40544882/) 3GBP
+	> [IKEA CYMBALBOMMA single duvet cover and pillowcase, white/blue](https://www.ikea.com/gb/en/p/cymbalblomma-duvet-cover-and-pillowcase-white-blue-40546956/) 5GBP
+	> [IKEA SORGMANTEL single duvet cover and pillowcase, white/green](https://www.ikea.com/gb/en/p/sorgmantel-duvet-cover-and-pillowcase-white-green-50549493/) 10GBP
+	
+	TOTAL 241GBP
 - [ ] [masterclass deep pie dish 9in](https://amzn.eu/d/0iZY8DyN) 12.99GBP
 - [ ] 27in 1440p 180Hz monitor from Habib 80
 	[HUANUO Monitor Arm x2](https://amzn.eu/d/0aBtOJem) 33.96GBP
 	^ buy in February
-- [ ] ## This leaves me with 1,735.87/3,000GBP.
-- [ ] I will then need to split 1,735.87GBP across the three months of Term #2; about 578GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,494.87/3,000GBP.
+- [ ] I will then need to split 1,494.87GBP across the three months of Term #2; about 498GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
 
 - [ ] During this term I want to save 2,000GBP of my 3,100GBP.
-- [ ] [IKEA TARVA single white bedframe](https://www.ikea.com/gb/en/p/tarva-bed-frame-white-stained-luroey-s09553992/) 99GBP
-	[IKEA AFJALL single firm foam mattress](https://www.ikea.com/gb/en/p/afjaell-foam-mattress-medium-firm-white-50569909/) 99GBP
-	[IKEA BARGLIM single fitted white sheet](https://www.ikea.com/gb/en/p/baerglim-fitted-sheet-white-50621455/) 5GBP for two
-	[IKEA SAFFEROT single duvet](https://www.ikea.com/gb/en/p/saefferot-duvet-12-tog-90538483/) 20GBP
-	[IKEA SANDGRASMAL Pillow](https://www.ikea.com/gb/en/p/sandgraesmal-pillow-40544882/) 3GBP
-	[IKEA CYMBALBOMMA single duvet cover and pillowcase, white/blue](https://www.ikea.com/gb/en/p/cymbalblomma-duvet-cover-and-pillowcase-white-blue-40546956/) 5GBP
-	[IKEA SORGMANTEL single duvet cover and pillowcase, white/green](https://www.ikea.com/gb/en/p/sorgmantel-duvet-cover-and-pillowcase-white-green-50549493/) 10GBP
-	TOTAL 241GBP
 - [ ] >[!Wii and accessories]-
 	>[two Wii nunchucks](https://zenmarket.jp/product.aspx?shop=rakuma&itemCode=e06ba7d9777e593f80ea56ed7c76256d) 4.94GBP
 	>[Wii with all cables and one Wiimote, nunchuck](https://zenmarket.jp/product.aspx?shop=rakuma&itemCode=a5dbbb9892f55cf7f4cff497a6a5646b) 24.68GBP
