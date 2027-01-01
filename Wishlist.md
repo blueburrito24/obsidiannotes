@@ -104,14 +104,13 @@ kanban-plugin: board
 - [ ] [Desert](https://www.youtube.com/watch?v=zOREN7bwZHU)
 
 
-## Term #2<br>TOTAL 1,716.21GBP
+## Term #2<br>TOTAL 1,735.91GBP
 
 - [ ] [Samsung Galaxy S24 Ultra 256GB Titanium Yellow, Unlocked B](https://uk.webuy.com/product-detail/?id=SSAMS928B256GTYUNLB) 480GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
 	[Spigen EZ Fit Screen Protector 2-Pack](https://amzn.eu/d/09q2IkdN) 21.05GBP
 - [ ] [Moondrop Quark2 Earphones USB-C](https://amzn.eu/d/0dvA89iy) 16.99GBP
-- [ ] [Lenovo ThinkCentre M93 16GB RAM, 256GB SSD](https://www.ebay.co.uk/itm/278047829587?) 82.23GBP
-	[ThinkCentre M90 series vertical stand](https://www.ebay.co.uk/itm/177793606963?) 8.99GBP
+- [ ] [Dell OptiPlex 3060 Micro PC, 8GB RAM, i5-8500T, 240GB SSD, No Wi-FI](https://www.ebay.co.uk/itm/307362977397?) 101.93GBP
 - [ ] [GMK104 WHITE](https://www.aliexpress.com/item/1005007806871217.html) 48.29GBP
 	[Gateron Milky Yellow Pro 110pcs](https://www.aliexpress.com/item/1005007039372956.html?) 26.58GBP
 	[Cherry White keycaps 125pcs](https://www.aliexpress.com/item/1005006471485316.html) 11.19GBP
@@ -134,8 +133,8 @@ kanban-plugin: board
 	[JSAUX ROG Ally X Screen Protector](https://amzn.eu/d/09YsbLL6) 9.99GBP
 	
 	^ I will use [Anatase Linux](https://anatase.org/) on this handheld with Steam Big Picture; I can add Stremio and VacuumTube for entertainment viewing with controller presets for easy browsing, adding emulated games and recomps with Steam ROM Manager, using plugins and themes through Decky Loader
-- [ ] ## This leaves me with 1,283.79/3,000GBP.
-- [ ] I will then need to split 1,283.79GBP across the three months of Term #2; about 427GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,264.09/3,000GBP.
+- [ ] I will then need to split 1,264.09GBP across the three months of Term #2; about 421GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
