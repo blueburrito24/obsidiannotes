@@ -102,7 +102,7 @@ kanban-plugin: board
 - [ ] [Desert](https://www.youtube.com/watch?v=zOREN7bwZHU)
 
 
-## Term #2<br>TOTAL 1,601.51GBP
+## Term #2<br>TOTAL 1,606.80GBP
 
 - [ ] [Samsung Galaxy S24 Ultra 256GB Titanium Yellow, Unlocked B](https://uk.webuy.com/product-detail/?id=SSAMS928B256GTYUNLB) 480GBP
 	[Spigen Tough Armour Case for S24 Ultra](https://amzn.eu/d/012lDMZv) 20.99GBP
@@ -122,7 +122,7 @@ kanban-plugin: board
 - [ ] [8BitDo Ultimate 2 Wireless Clear Blue](https://amzn.eu/d/0iBnTeUN) 44.20GBP
 - [ ] [8BitDo SN30 Pro Bluetooth HE Purple](https://amzn.eu/d/0j4gDvBS) 39.99GBP
 - [ ] [Steam shopping cart](https://store.steampowered.com/cart/?snr=1_12_4_) 76.67GBP
-- [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 62.16GBP
+- [ ] [Loaded shopping cart](https://www.loaded.com/checkout/) 67.45GBP
 - [ ] [DSi USB-C port replacement piece](https://www.aliexpress.com/item/1005010672950567.html) 8.38GBP for 2pcs
 - [ ] >[!Single bed from IKEA]-
 	> [IKEA TARVA single white bedframe](https://www.ikea.com/gb/en/p/tarva-bed-frame-white-stained-luroey-s09553992/) 99GBP
@@ -139,8 +139,8 @@ kanban-plugin: board
 	[HUANUO Monitor Arm x2](https://amzn.eu/d/0aBtOJem) 33.96GBP
 	[UGREEN DisplayPort Cable 2M 2pcs](https://amzn.eu/d/096LSDYk) 15.98GBP
 	^ buy in February
-- [ ] ## This leaves me with 1,398.49/3,000GBP.
-- [ ] I will then need to split 1,398.49GBP across the three months of Term #2; about 466GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
+- [ ] ## This leaves me with 1,393.20/3,000GBP.
+- [ ] I will then need to split 1,393.20GBP across the three months of Term #2; about 464GBP per month to spend on gym, transit and other expenses alongside saving up money at the end of the month.
 
 
 ## Term #3<br>TOTAL ---GBP
